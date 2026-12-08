@@ -1,0 +1,3613 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>神戶五日行程手冊｜12/17–12/21</title>
+  <style>
+    :root {
+      /* User-Specified Kobe Harbor Palette */
+      --cream: #FAFBF3;
+      --cream-deep: #F0F1E5;
+      --card: #ECECD8;
+      --navy: #608BC1;
+      --navy-hover: #4B76AC;
+      --blue: #133E87;
+      --sky: #CBDCEB;
+      --sky-soft: #E9F1F8;
+      --accent: #FF5722;
+      --accent-soft: #FFF0EB;
+      --accent-border: #FFBCAA;
+
+      --ink: #172B4D;
+      --ink-soft: #4A6280;
+      --ink-muted: #7088A6;
+
+      --shadow-soft: 0 6px 22px rgba(19, 62, 135, 0.06);
+      --shadow-card: 0 2px 10px rgba(19, 62, 135, 0.04);
+      --radius-card: 16px;
+      --font-sans: "Zen Maru Gothic", "PingFang TC", "Hiragino Maru Gothic ProN", "Microsoft JhengHei", "Noto Sans TC", system-ui, -apple-system, sans-serif;
+      --font-serif: "Shippori Mincho", "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--cream);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background-color: var(--cream);
+      background-image:
+        radial-gradient(rgba(96, 139, 193, 0.16) 1.1px, transparent 1.1px),
+        radial-gradient(rgba(19, 62, 135, 0.07) 1px, transparent 1px);
+      background-size: 26px 26px, 44px 44px;
+      background-position: 0 0, 13px 13px;
+      line-height: 1.68;
+      font-size: 15px;
+      overflow-x: hidden;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      touch-action: manipulation;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .app-shell {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 18px 72px;
+    }
+
+    .nautical-ico {
+      display: inline-block;
+      vertical-align: -0.18em;
+      flex-shrink: 0;
+    }
+
+    /* Hero Magazine Cover Frame with Sea-Wave Cut */
+    .hero {
+      position: relative;
+      margin: 18px 0 14px;
+      background: var(--card);
+      border: 2px solid var(--blue);
+      border-radius: 4px;
+      box-shadow: 0 8px 26px rgba(19, 62, 135, 0.08);
+      overflow: hidden;
+    }
+
+    .hero-top-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 18px;
+      border-bottom: 1.5px solid var(--blue);
+      background: rgba(203, 220, 235, 0.24);
+      flex-wrap: wrap;
+    }
+
+    .stamp-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: var(--blue);
+    }
+
+    .quick-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .quick-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: none;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 700;
+      transition: transform 0.16s ease, background 0.16s ease;
+    }
+
+    .quick-btn:hover {
+      transform: translateY(-1px);
+      background: var(--navy-hover);
+    }
+
+    .quick-btn .accent-ping {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 2.5px rgba(255, 87, 34, 0.35);
+    }
+
+    .quick-btn.secondary {
+      background: transparent;
+      color: var(--blue);
+      padding: 6px 8px;
+    }
+
+    .quick-btn.secondary:hover {
+      background: rgba(203, 220, 235, 0.45);
+      transform: none;
+    }
+
+    .hero-art-wrap {
+      position: relative;
+      width: 100%;
+      height: 215px;
+      overflow: hidden;
+      background: var(--sky);
+    }
+
+    @media (min-width: 680px) {
+      .hero-art-wrap {
+        height: 260px;
+      }
+    }
+
+    .hero-art-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 58%;
+      display: block;
+    }
+
+    .hero-wave-wrap {
+      position: relative;
+      margin-top: -22px;
+      z-index: 2;
+      line-height: 0;
+    }
+
+    .hero-wave-bottom {
+      display: block;
+      width: 100%;
+      height: 26px;
+    }
+
+    .hero-body {
+      position: relative;
+      padding: 8px 18px 18px;
+      text-align: center;
+      background: var(--card);
+    }
+
+    .hero-title-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .hero-emblem {
+      color: var(--blue);
+      opacity: 0.78;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(23px, 5vw, 30px);
+      font-weight: 700;
+      margin: 0;
+      letter-spacing: 0.06em;
+      color: var(--blue);
+    }
+
+    .hero-title .accent-dot {
+      color: var(--accent);
+    }
+
+    .trip-meta-pills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12.5px;
+      color: var(--ink-soft);
+    }
+
+    .meta-pill strong {
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    /* Sticky Day Tabs — Clear Framed Tabs */
+    .tabs-sticky {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      padding: 10px 0 12px;
+      margin-bottom: 6px;
+      background: rgba(250, 251, 243, 0.93);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .tabs-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 2px 2px 4px;
+    }
+
+    .tabs-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .day-tab {
+      flex: 1 0 auto;
+      min-width: 112px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1px;
+      padding: 9px 10px;
+      border-radius: 4px;
+      border: 1.5px solid var(--blue);
+      background: var(--card);
+      color: var(--ink-soft);
+      transition: all 0.18s ease;
+      position: relative;
+    }
+
+    .day-tab:hover {
+      border-color: var(--blue);
+      background: var(--sky-soft);
+      transform: translateY(-1px);
+    }
+
+    .day-tab .tab-day-num {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+
+    .day-tab .tab-date {
+      font-family: var(--font-serif);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--blue);
+    }
+
+    .day-tab .tab-tag {
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      white-space: nowrap;
+    }
+
+    .day-tab.active {
+      background: var(--navy);
+      border-color: var(--blue);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(19, 62, 135, 0.18);
+      transform: translateY(-1px);
+    }
+
+    .day-tab.active::after {
+      content: "";
+      position: absolute;
+      bottom: 4px;
+      width: 16px;
+      height: 2.5px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .day-tab.active .tab-day-num { color: var(--sky); }
+    .day-tab.active .tab-date,
+    .day-tab.active .tab-tag { color: #FFFFFF; }
+
+    /* Day Panel */
+    .day-panel {
+      display: none;
+      animation: fadeSlide 0.22s ease;
+    }
+
+    .day-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ==================== JAPANESE TRAVEL MAGAZINE SPREAD ==================== */
+    .mag-page {
+      background: var(--card);
+      border: 2px solid var(--blue);
+      border-radius: 4px;
+      box-shadow: 0 8px 26px rgba(19, 62, 135, 0.08);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Guidebook Course Header Grid */
+    .mag-header {
+      display: grid;
+      grid-template-columns: 106px 1fr;
+      border-bottom: 1.5px solid var(--blue);
+      background: var(--card);
+    }
+
+    .mag-course-col {
+      border-right: 1.5px solid var(--blue);
+      padding: 14px 10px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: rgba(203, 220, 235, 0.22);
+    }
+
+    .mag-hex {
+      width: 58px;
+      height: 64px;
+      background: var(--blue);
+      clip-path: polygon(50% 0%, 96% 25%, 96% 75%, 50% 100%, 4% 75%, 4% 25%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      line-height: 1.05;
+    }
+
+    .mag-hex-label {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--sky);
+    }
+
+    .mag-hex-num {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .mag-theme-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--blue);
+      letter-spacing: 0.06em;
+      text-align: center;
+    }
+
+    .mag-header-right {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .mag-meta-row {
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+      border-bottom: 1.5px solid var(--blue);
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      flex-wrap: wrap;
+    }
+
+    .mag-week-cell {
+      flex: 1 1 auto;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 14px;
+      flex-wrap: wrap;
+    }
+
+    .mag-meta-k {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-right: 2px;
+    }
+
+    .mag-wd {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .mag-wd-box {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 13px;
+      height: 13px;
+      border: 1.2px solid var(--navy);
+      border-radius: 2px;
+      font-size: 10px;
+      line-height: 1;
+    }
+
+    .mag-wd.is-today {
+      color: var(--blue);
+      font-weight: 800;
+    }
+
+    .mag-wd.is-today .mag-wd-box {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #FFFFFF;
+      font-weight: 800;
+    }
+
+    .mag-date-cell {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-left: 1.5px solid var(--blue);
+      white-space: nowrap;
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    .mag-title-cell {
+      flex: 1;
+      padding: 14px 18px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .mag-heading {
+      font-family: var(--font-serif);
+      font-size: clamp(19px, 3.8vw, 24px);
+      font-weight: 700;
+      margin: 0;
+      color: var(--blue);
+      line-height: 1.35;
+      letter-spacing: 0.03em;
+    }
+
+    .mag-subnote {
+      margin: 4px 0 0;
+      font-size: 12.5px;
+      color: var(--ink-soft);
+    }
+
+    .mag-header-emblem {
+      flex-shrink: 0;
+      color: var(--blue);
+      opacity: 0.25;
+    }
+
+    /* Magazine Page Inner Body */
+    .mag-body {
+      padding: 18px 24px 22px;
+    }
+
+    /* START Row */
+    .mag-start-row {
+      display: grid;
+      grid-template-columns: 94px 1fr;
+      gap: 16px;
+      align-items: baseline;
+      padding: 2px 0 12px;
+    }
+
+    .mag-start-badge {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: var(--blue);
+      border-bottom: 2px solid var(--blue);
+      padding-bottom: 2px;
+      width: fit-content;
+    }
+
+    .mag-start-desc {
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      font-weight: 600;
+    }
+
+    /* Horizontal Editorial Connector (Walk / Transit) */
+    .mag-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 10px 0 8px;
+      color: var(--blue);
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .mag-divider::before,
+    .mag-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--navy);
+      opacity: 0.55;
+    }
+
+    .mag-divider-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      color: var(--blue);
+    }
+
+    .mag-divider.walk {
+      margin: 8px 0;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    .mag-divider.walk .mag-divider-label {
+      color: var(--ink-soft);
+      font-size: 12px;
+    }
+
+    /* Editorial Transit Row — Same Prominent Scale & Left Time Spine as Spots */
+    .mag-transit-row {
+      display: grid;
+      grid-template-columns: 94px 1fr;
+      gap: 16px;
+      align-items: start;
+      padding: 15px 14px;
+      margin: 4px 0;
+      border-radius: 6px;
+      background: rgba(203, 220, 235, 0.42);
+    }
+
+    .mag-transit-heading {
+      font-family: var(--font-serif);
+      font-size: 17.5px;
+      font-weight: 700;
+      color: var(--blue);
+      margin: 0 0 7px;
+      line-height: 1.35;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .route-arrow {
+      color: var(--accent);
+      font-family: var(--font-sans);
+      font-weight: 800;
+    }
+
+    .mag-transit-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      font-size: 14px;
+      line-height: 1.62;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .mag-transit-meta strong {
+      color: var(--blue);
+      font-weight: 700;
+      margin-right: 4px;
+    }
+
+    .timetable-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0 10px;
+    }
+
+    .time-slot {
+      display: inline-flex;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 4px;
+      background: #FAFBF3;
+      color: var(--blue);
+    }
+
+    .time-slot.backup {
+      background: rgba(250, 251, 243, 0.65);
+      color: var(--ink-soft);
+      font-weight: 600;
+    }
+
+    .notice-box {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      padding: 7px 11px;
+      border-radius: 4px;
+      font-size: 13.5px;
+      margin: 6px 0 9px;
+      line-height: 1.55;
+    }
+
+    .notice-box.warn {
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      color: #B93811;
+      font-weight: 700;
+    }
+
+    .notice-box.good {
+      background: rgba(250, 251, 243, 0.85);
+      border-left: 3px solid var(--navy);
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    .track-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+      padding-top: 2px;
+    }
+
+    .track-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 700;
+      border: none;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .track-btn:hover {
+      background: var(--navy-hover);
+      transform: translateY(-1px);
+    }
+
+    .track-btn .live-dot {
+      width: 6.5px;
+      height: 6.5px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 2.5px rgba(255, 87, 34, 0.35);
+      animation: pulseDot 1.8s infinite;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.25); opacity: 0.72; }
+    }
+
+    .track-btn.alt {
+      background: transparent;
+      color: var(--blue);
+      padding: 4px 2px;
+      font-size: 12.5px;
+    }
+
+    .track-btn.alt:hover {
+      background: transparent;
+      transform: none;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* 3-Column Magazine Spot Row */
+    .mag-stop {
+      display: grid;
+      grid-template-columns: 94px 1fr 196px;
+      gap: 18px;
+      align-items: center;
+      padding: 18px 0;
+    }
+
+    .mag-stop.no-photo {
+      grid-template-columns: 94px 1fr;
+    }
+
+    .mag-stop + .mag-stop {
+      border-top: 1px dashed rgba(96, 139, 193, 0.45);
+    }
+
+    .mag-time-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+      padding-top: 2px;
+    }
+
+    .mag-time-start {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--blue);
+      line-height: 1.1;
+      letter-spacing: 0.02em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .mag-time-end {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .mag-area-pill {
+      display: inline-block;
+      margin-top: 2px;
+      padding: 2px 7px;
+      border-radius: 3px;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.45;
+    }
+
+    .mag-area-pill.deep {
+      background: var(--blue);
+    }
+
+    .mag-area-pill.accent {
+      background: var(--accent);
+    }
+
+    .mag-margin-doodle {
+      margin-top: 10px;
+      color: var(--navy);
+      opacity: 0.34;
+    }
+
+    .mag-content-col {
+      min-width: 0;
+    }
+
+    .spot-title {
+      font-family: var(--font-serif);
+      font-size: 17.5px;
+      font-weight: 700;
+      margin: 0 0 7px;
+      color: var(--blue);
+      line-height: 1.35;
+    }
+
+    /* Clean Magazine Editorial Spot Description */
+    .spot-desc {
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: var(--ink);
+      margin: 0 0 8px;
+      padding: 1px 0 1px 10px;
+      border-left: 2px solid var(--sky);
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 12px;
+      margin-top: 2px;
+    }
+
+    .action-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 0;
+      color: var(--navy);
+      transition: color 0.15s ease;
+    }
+
+    .action-link:hover {
+      color: var(--blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .action-link.phone {
+      background: var(--accent-soft);
+      color: #C83E12;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .action-link.phone:hover {
+      text-decoration: none;
+      background: #FFE3DA;
+    }
+
+    /* Circular Scrapbook Cutout Magazine Photo */
+    .spot-art-box.mag-photo-col {
+      position: relative;
+      width: 172px;
+      height: 172px;
+      padding: 6px;
+      border-radius: 50%;
+      background: #FAFBF3;
+      border: 1.5px solid var(--blue);
+      box-shadow: 4px 5px 0 rgba(203, 220, 235, 0.9), 0 4px 12px rgba(19, 62, 135, 0.1);
+      cursor: zoom-in;
+      justify-self: center;
+      overflow: visible;
+      transform: rotate(-1.6deg);
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .mag-stop:nth-of-type(even) .spot-art-box.mag-photo-col {
+      transform: rotate(1.8deg);
+    }
+
+    .spot-art-box.mag-photo-col:hover {
+      transform: rotate(0deg) scale(1.03);
+      box-shadow: 5px 6px 0 rgba(96, 139, 193, 0.45), 0 6px 16px rgba(19, 62, 135, 0.14);
+    }
+
+    .spot-art-box.mag-photo-col img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center center;
+      display: block;
+    }
+
+    .spot-art-box.mag-photo-col img.pos-top {
+      object-position: center 22%;
+    }
+
+    .photo-credit-badge {
+      position: absolute;
+      left: 50%;
+      bottom: -8px;
+      transform: translateX(-50%);
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--blue);
+      background: #FAFBF3;
+      border: 1px solid var(--sky);
+      padding: 1px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    /* Inline Fee Tag & Ticket Breakdown (Magazine Style) */
+    .mag-fee-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      margin: 0 0 8px;
+      font-size: 12.5px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .mag-fee-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 9px;
+      border-radius: 4px;
+      background: #FAFBF3;
+      border: 1px solid var(--sky);
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    .mag-fee-pill .yen {
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .mag-fee-note {
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+
+    .mag-ticket-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin: 0 0 9px;
+      padding: 8px 11px;
+      border-radius: 5px;
+      background: rgba(250, 251, 243, 0.72);
+      border-left: 2.5px solid var(--navy);
+      font-size: 12.5px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .mag-ticket-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px 12px;
+    }
+
+    .mag-ticket-name {
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    .mag-ticket-price {
+      color: var(--ink);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .mag-ticket-price .yen {
+      color: var(--accent);
+    }
+
+    .mag-ticket-tip {
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      width: 100%;
+    }
+
+    /* Fee Summary Modal Table */
+    .fee-summary-cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .fee-sum-box {
+      background: var(--cream);
+      border: 1px solid var(--sky);
+      border-radius: 10px;
+      padding: 10px 12px;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .fee-sum-box.total {
+      background: var(--sky-soft);
+      border-color: var(--navy);
+    }
+
+    .fee-sum-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink-soft);
+      margin-bottom: 2px;
+    }
+
+    .fee-sum-val {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--blue);
+    }
+
+    .fee-sum-sub {
+      font-size: 11.5px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .fee-sec-title {
+      font-family: var(--font-serif);
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--blue);
+      margin: 14px 0 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .fee-table-wrap {
+      overflow-x: auto;
+      margin-bottom: 8px;
+    }
+
+    .fee-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .fee-table th,
+    .fee-table td {
+      padding: 6px 8px;
+      border-bottom: 1px solid var(--sky);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .fee-table th {
+      font-size: 11.5px;
+      color: var(--navy);
+      font-weight: 800;
+      background: rgba(250, 251, 243, 0.7);
+      white-space: nowrap;
+    }
+
+    .fee-table td.num {
+      text-align: right;
+      white-space: nowrap;
+      font-weight: 700;
+      color: var(--blue);
+    }
+
+    .fee-table td.note {
+      font-size: 11.5px;
+      color: var(--ink-soft);
+    }
+
+    /* Magazine Page Bottom Checkered Accent Bar */
+    .mag-page-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 20px;
+      border-top: 1.5px solid var(--blue);
+      background:
+        repeating-linear-gradient(
+          90deg,
+          rgba(203, 220, 235, 0.52) 0,
+          rgba(203, 220, 235, 0.52) 6px,
+          #FAFBF3 6px,
+          #FAFBF3 12px
+        );
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: var(--blue);
+    }
+
+    /* Bottom Day Pager */
+    .day-pager {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--sky);
+    }
+
+    .pager-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: none;
+      background: transparent;
+      color: var(--blue);
+      font-size: 13.5px;
+      font-weight: 700;
+      transition: background 0.15s ease;
+    }
+
+    .pager-btn:hover:not(:disabled) {
+      background: rgba(203, 220, 235, 0.45);
+    }
+
+    .pager-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    .page-footer {
+      margin-top: 32px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 12px;
+      padding: 14px 10px;
+      line-height: 1.85;
+    }
+
+    .footer-harbor-icons {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      color: var(--blue);
+      margin-bottom: 8px;
+      opacity: 0.75;
+    }
+
+    .footer-harbor-icons .dot-sep {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    /* Modal / Lightbox */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(19, 38, 72, 0.52);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 540px;
+      max-height: 86vh;
+      overflow-y: auto;
+      background: var(--card);
+      border-radius: 20px;
+      padding: 20px 22px;
+      box-shadow: 0 20px 48px rgba(19, 62, 135, 0.22);
+      animation: fadeSlide 0.2s ease;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--sky);
+      margin-bottom: 14px;
+    }
+
+    .modal-title {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      margin: 0;
+      color: var(--blue);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .modal-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: none;
+      background: var(--cream);
+      color: var(--blue);
+      font-size: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hub-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .hub-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 10px;
+      border-radius: 12px;
+      transition: background 0.15s ease;
+    }
+
+    .hub-item:hover {
+      background: var(--sky-soft);
+    }
+
+    .hub-item-title { font-weight: 700; font-size: 14px; color: var(--blue); }
+    .hub-item-sub   { font-size: 12px; color: var(--ink-soft); }
+
+    .hub-go {
+      font-size: 12px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: var(--navy);
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .lightbox-card {
+      max-width: 780px;
+      padding: 14px;
+      background: var(--cream);
+    }
+
+    .lightbox-stage {
+      width: 100%;
+      max-height: 68vh;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #0F2342;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-stage img {
+      max-width: 100%;
+      max-height: 68vh;
+      width: auto;
+      height: auto;
+      display: block;
+    }
+
+    .lightbox-credit {
+      text-align: center;
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-top: 8px;
+    }
+
+    /* ==================== RESPONSIVE MOBILE & TABLET LAYOUT ==================== */
+    /* Tablet & Compact Desktop (<= 768px) */
+    @media (max-width: 768px) {
+      .app-shell {
+        padding: 0 14px calc(64px + env(safe-area-inset-bottom));
+      }
+      .mag-stop {
+        grid-template-columns: 86px 1fr 158px;
+        gap: 14px;
+      }
+      .spot-art-box.mag-photo-col {
+        width: 150px;
+        height: 150px;
+      }
+    }
+
+    /* Mobile Phones (<= 660px) */
+    @media (max-width: 660px) {
+      .app-shell {
+        padding-top: 0;
+        padding-left: max(10px, env(safe-area-inset-left));
+        padding-right: max(10px, env(safe-area-inset-right));
+        padding-bottom: calc(56px + env(safe-area-inset-bottom));
+      }
+
+      /* Hero Cover Mobile Polish */
+      .hero {
+        margin: 10px 0 10px;
+      }
+      .hero-top-strip {
+        padding: 10px 12px;
+        gap: 8px;
+      }
+      .stamp-badge {
+        width: 100%;
+        justify-content: center;
+        font-size: 11.5px;
+      }
+      .quick-actions {
+        width: 100%;
+        gap: 8px;
+      }
+      .quick-btn {
+        flex: 1 1 0;
+        justify-content: center;
+        min-height: 38px;
+        padding: 8px 10px;
+        font-size: 13px;
+      }
+      .quick-btn.secondary {
+        background: #FAFBF3;
+        border: 1.5px solid var(--blue);
+        padding: 7px 10px;
+      }
+      .hero-art-wrap {
+        height: 175px;
+      }
+      .hero-wave-wrap {
+        margin-top: -18px;
+      }
+      .hero-wave-bottom {
+        height: 20px;
+      }
+      .hero-body {
+        padding: 6px 12px 14px;
+      }
+      .hero-title-row {
+        gap: 8px;
+        margin-bottom: 6px;
+      }
+      .hero-emblem {
+        width: 18px;
+        height: 18px;
+      }
+      .hero-title {
+        font-size: clamp(20px, 5.6vw, 25px);
+        letter-spacing: 0.04em;
+      }
+      .trip-meta-pills {
+        gap: 4px 12px;
+      }
+      .meta-pill {
+        font-size: 12px;
+      }
+
+      /* Sticky 5-Day Tab Bar — All 5 Days Visible at Once (No Horizontal Scroll!) */
+      .tabs-sticky {
+        margin: 0 calc(-1 * max(10px, env(safe-area-inset-left))) 10px;
+        padding: 8px max(10px, env(safe-area-inset-left)) 9px;
+        border-bottom: 1px solid rgba(19, 62, 135, 0.14);
+        box-shadow: 0 4px 12px rgba(19, 62, 135, 0.05);
+      }
+      .tabs-bar {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 5px;
+        overflow: visible;
+        padding: 0;
+      }
+      .day-tab {
+        min-width: 0;
+        min-height: 48px;
+        padding: 6px 2px 8px;
+        border-radius: 6px;
+        gap: 1px;
+      }
+      .day-tab:hover {
+        transform: none;
+      }
+      .day-tab.active {
+        transform: none;
+      }
+      .day-tab .tab-day-num {
+        font-size: 9.5px;
+        letter-spacing: 0.03em;
+      }
+      .day-tab .tab-date {
+        font-size: 12.5px;
+        white-space: nowrap;
+      }
+      .day-tab .tab-tag {
+        display: none;
+      }
+
+      /* Magazine Course Header — Full-Width Stacked Mobile Header */
+      .mag-header {
+        grid-template-columns: 1fr;
+      }
+      .mag-course-col {
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 10px;
+        padding: 9px 12px;
+        border-right: none;
+        border-bottom: 1.5px solid var(--blue);
+      }
+      .mag-hex {
+        width: 38px;
+        height: 42px;
+        flex-shrink: 0;
+      }
+      .mag-hex-label {
+        font-size: 7.5px;
+        letter-spacing: 0.08em;
+      }
+      .mag-hex-num {
+        font-size: 16px;
+      }
+      .mag-theme-label {
+        font-size: 13.5px;
+        text-align: left;
+      }
+      .mag-meta-row {
+        flex-direction: column-reverse;
+      }
+      .mag-date-cell {
+        border-left: none;
+        width: 100%;
+        padding: 6px 12px;
+        font-size: 12.5px;
+        background: rgba(250, 251, 243, 0.55);
+      }
+      .mag-week-cell {
+        width: 100%;
+        justify-content: space-between;
+        padding: 6px 12px;
+        gap: 3px;
+        border-top: 1px dashed var(--sky);
+      }
+      .mag-title-cell {
+        padding: 12px 12px 13px;
+      }
+      .mag-heading {
+        font-size: clamp(17.5px, 4.9vw, 21px);
+        line-height: 1.4;
+      }
+      .mag-subnote {
+        font-size: 12.5px;
+        line-height: 1.55;
+      }
+      .mag-header-emblem {
+        display: none;
+      }
+
+      /* Magazine Body, Spots & Transit Cards */
+      .mag-body {
+        padding: 12px 11px 16px;
+      }
+      .mag-start-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+      .mag-divider {
+        gap: 8px;
+        margin: 12px 0 8px;
+        font-size: 12px;
+      }
+      .mag-divider-label {
+        white-space: normal;
+        text-align: center;
+      }
+      .mag-stop,
+      .mag-stop.no-photo {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 14px 4px;
+      }
+      .mag-transit-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 13px 12px;
+        border-radius: 8px;
+      }
+
+      /* Crisp Horizontal Time Bar on Mobile (Time Left, Area Pill Right) */
+      .mag-time-col {
+        flex-direction: row;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 6px 8px;
+        padding-top: 0;
+        padding-bottom: 7px;
+        border-bottom: 1px dashed rgba(96, 139, 193, 0.38);
+        width: 100%;
+      }
+      .mag-time-start {
+        font-size: 16px;
+      }
+      .mag-time-end {
+        font-size: 12.5px;
+      }
+      .mag-area-pill {
+        margin-top: 0;
+        margin-left: auto;
+        align-self: center;
+        font-size: 11px;
+        padding: 2px 8px;
+      }
+      .mag-margin-doodle {
+        display: none;
+      }
+
+      /* Typography & Spacing */
+      .spot-title {
+        font-size: 17px;
+        margin: 0 0 8px;
+      }
+      .spot-desc {
+        font-size: 14px;
+        line-height: 1.65;
+        margin-bottom: 10px;
+      }
+      .mag-transit-heading {
+        font-size: 16px;
+        line-height: 1.4;
+      }
+      .mag-transit-meta {
+        font-size: 13.5px;
+        gap: 5px;
+      }
+      .timetable-row {
+        gap: 6px;
+      }
+      .time-slot {
+        font-size: 12.5px;
+        padding: 5px 9px;
+      }
+      .notice-box {
+        font-size: 13px;
+        padding: 8px 10px;
+      }
+
+      /* Circular Photo Breathing Room */
+      .spot-art-box.mag-photo-col {
+        width: 152px;
+        height: 152px;
+        margin: 4px auto 12px;
+      }
+
+      /* Thumb-Friendly Action & Tracker Tap Targets */
+      .card-actions {
+        gap: 8px;
+        margin-top: 6px;
+      }
+      .action-link {
+        padding: 7px 12px;
+        min-height: 36px;
+        border-radius: 999px;
+        background: #FAFBF3;
+        border: 1px solid var(--sky);
+        font-size: 12.5px;
+        color: var(--blue);
+      }
+      .action-link:hover {
+        text-decoration: none;
+        background: var(--sky-soft);
+      }
+      .action-link.phone {
+        background: var(--accent-soft);
+        border-color: var(--accent-border);
+        color: #C83E12;
+        padding: 7px 13px;
+        min-height: 36px;
+      }
+      .track-bar {
+        gap: 8px;
+        margin-top: 4px;
+      }
+      .track-btn {
+        min-height: 38px;
+        padding: 8px 14px;
+        font-size: 13px;
+      }
+      .track-btn.alt {
+        min-height: 36px;
+        padding: 7px 12px;
+        border-radius: 999px;
+        background: rgba(250, 251, 243, 0.88);
+        border: 1px solid var(--sky);
+        font-size: 12.5px;
+      }
+
+      /* Inline Fees & Ticket Rows */
+      .mag-fee-line {
+        gap: 5px 8px;
+        font-size: 12.5px;
+      }
+      .mag-ticket-list {
+        padding: 8px 10px;
+      }
+      .mag-ticket-row {
+        gap: 2px 8px;
+      }
+
+      /* Daily Magazine Footer Bar */
+      .mag-page-foot {
+        padding: 9px 12px;
+        gap: 6px 10px;
+        font-size: 11px;
+        letter-spacing: 0.03em;
+        line-height: 1.45;
+      }
+      .mag-page-foot span:last-child {
+        flex-shrink: 0;
+      }
+
+      /* Bottom Day Pager — Easy Thumb Navigation */
+      .day-pager {
+        margin-top: 20px;
+        padding-top: 14px;
+      }
+      .pager-btn {
+        min-height: 44px;
+        padding: 9px 14px;
+        background: var(--card);
+        border: 1.5px solid var(--blue);
+        border-radius: 6px;
+        font-size: 13px;
+      }
+
+      /* Native Mobile Bottom-Sheet Modals (Transit Hub & Fee Summary) */
+      #hubModal.modal-backdrop,
+      #feeModal.modal-backdrop {
+        align-items: flex-end;
+        padding: 0;
+      }
+      #hubModal .modal-card,
+      #feeModal .modal-card {
+        max-width: 100% !important;
+        max-height: 90dvh;
+        border-radius: 20px 20px 0 0;
+        padding: 0 14px calc(20px + env(safe-area-inset-bottom));
+      }
+      #hubModal .modal-head,
+      #feeModal .modal-head {
+        position: sticky;
+        top: 0;
+        z-index: 6;
+        background: var(--card);
+        padding: 16px 0 11px;
+        margin-bottom: 12px;
+      }
+      .modal-title {
+        font-size: 16px;
+      }
+      .modal-close {
+        width: 38px;
+        height: 38px;
+        font-size: 20px;
+        flex-shrink: 0;
+      }
+      .hub-list {
+        gap: 8px;
+      }
+      .hub-item {
+        background: var(--cream);
+        border: 1px solid var(--sky);
+        padding: 11px 12px;
+        gap: 10px;
+      }
+      .hub-item-title {
+        font-size: 13.5px;
+      }
+      .hub-go {
+        padding: 6px 11px;
+        font-size: 12px;
+      }
+
+      /* Responsive Fee Summary Cards + Zero-Scroll Fee Table -> Mobile Cards */
+      .fee-summary-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin-bottom: 14px;
+      }
+      .fee-sum-box.total {
+        grid-column: 1 / -1;
+      }
+      .fee-sum-val {
+        font-size: 15.5px;
+      }
+      .fee-sec-title {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+        font-size: 14px;
+      }
+      .fee-table-wrap {
+        overflow-x: visible;
+      }
+      .fee-table,
+      .fee-table tbody {
+        display: block;
+        width: 100%;
+      }
+      .fee-table thead {
+        display: none;
+      }
+      .fee-table tr {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px 8px;
+        padding: 10px 12px;
+        margin-bottom: 8px;
+        background: var(--cream);
+        border: 1px solid var(--sky);
+        border-radius: 10px;
+      }
+      .fee-table td {
+        display: block;
+        border-bottom: none;
+        padding: 0;
+      }
+      .fee-table td:nth-child(1) {
+        grid-column: 1 / -1;
+        font-size: 11px;
+        font-weight: 800;
+        color: var(--navy);
+        letter-spacing: 0.03em;
+      }
+      .fee-table td:nth-child(2) {
+        grid-column: 1 / -1;
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--blue);
+        line-height: 1.4;
+        padding-bottom: 2px;
+      }
+      .fee-table td:nth-child(3) {
+        text-align: left;
+        background: rgba(203, 220, 235, 0.36);
+        padding: 5px 9px;
+        border-radius: 6px;
+        font-size: 12.5px;
+        color: var(--blue);
+      }
+      .fee-table td:nth-child(3)::before {
+        content: "單人 ";
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--ink-soft);
+      }
+      .fee-table td:nth-child(4) {
+        text-align: left;
+        background: var(--accent-soft);
+        padding: 5px 9px;
+        border-radius: 6px;
+        font-size: 12.5px;
+        color: var(--accent);
+      }
+      .fee-table td:nth-child(4)::before {
+        content: "2人 ";
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--ink-soft);
+      }
+      .fee-table td:nth-child(5) {
+        grid-column: 1 / -1;
+        padding-top: 5px;
+        margin-top: 2px;
+        border-top: 1px dashed var(--sky);
+        font-size: 12px;
+        line-height: 1.5;
+      }
+
+      /* Lightbox Mobile Polish */
+      #lightboxModal.modal-backdrop {
+        padding: 12px;
+      }
+      .lightbox-card {
+        padding: 12px;
+        border-radius: 16px;
+      }
+      .lightbox-stage,
+      .lightbox-stage img {
+        max-height: 70dvh;
+      }
+    }
+
+    /* Extra Small Phones (<= 390px, e.g. iPhone SE / compact Android) */
+    @media (max-width: 390px) {
+      .hero-art-wrap {
+        height: 152px;
+      }
+      .quick-btn {
+        font-size: 12px;
+        padding: 7px 8px;
+      }
+      .tabs-bar {
+        gap: 4px;
+      }
+      .day-tab {
+        padding: 6px 1px 7px;
+      }
+      .day-tab .tab-date {
+        font-size: 11.5px;
+      }
+      .mag-meta-k {
+        display: none;
+      }
+      .mag-wd {
+        font-size: 11px;
+      }
+      .mag-wd-box {
+        width: 12px;
+        height: 12px;
+      }
+      .spot-art-box.mag-photo-col {
+        width: 140px;
+        height: 140px;
+      }
+      .pager-btn {
+        padding: 8px 10px;
+        font-size: 12.5px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <!-- Reusable Monochrome Kobe Harbor SVG Symbol Library -->
+  <svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+    <defs>
+      <!-- Anchor 船錨 -->
+      <symbol id="ico-anchor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="5" r="2.2"/>
+        <line x1="12" y1="7.2" x2="12" y2="21"/>
+        <line x1="8" y1="10.5" x2="16" y2="10.5"/>
+        <path d="M5 13.5a7 7 0 0 0 14 0"/>
+        <polyline points="3.5 14.5 5 12.8 6.8 14.5"/>
+        <polyline points="17.2 14.5 19 12.8 20.5 14.5"/>
+      </symbol>
+
+      <!-- Ship's Helm 船舵 -->
+      <symbol id="ico-helm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="6.5"/>
+        <circle cx="12" cy="12" r="2.1"/>
+        <line x1="12" y1="2.2" x2="12" y2="9.9"/>
+        <line x1="12" y1="14.1" x2="12" y2="21.8"/>
+        <line x1="2.2" y1="12" x2="9.9" y2="12"/>
+        <line x1="14.1" y1="12" x2="21.8" y2="12"/>
+        <line x1="5.1" y1="5.1" x2="10.5" y2="10.5"/>
+        <line x1="13.5" y1="13.5" x2="18.9" y2="18.9"/>
+        <line x1="18.9" y1="5.1" x2="13.5" y2="10.5"/>
+        <line x1="10.5" y1="13.5" x2="5.1" y2="18.9"/>
+      </symbol>
+
+      <!-- Sailboat 帆船 -->
+      <symbol id="ico-sailboat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="11.5" y1="3.2" x2="11.5" y2="16.2"/>
+        <path d="M11.5 4.2 L18.5 14.2 L11.5 14.2 Z"/>
+        <path d="M11.5 6.8 L6.2 14.2 L11.5 14.2 Z"/>
+        <path d="M3.5 16.5 H20.5 L18.2 19.8 H5.8 Z"/>
+        <path d="M2.5 21.6 Q6 20.1 9.5 21.6 T16.5 21.6 T22 21.6"/>
+      </symbol>
+
+      <!-- Compass 羅盤 -->
+      <symbol id="ico-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9"/>
+        <polygon points="12,5.5 14,10 18.5,12 14,14 12,18.5 10,14 5.5,12 10,10"/>
+        <circle cx="12" cy="12" r="1.3"/>
+      </symbol>
+
+      <!-- Kobe Port Tower 神戶港塔線條 -->
+      <symbol id="ico-tower" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="12" y1="2" x2="12" y2="4.2"/>
+        <path d="M8.5 4.5 H15.5 L14.5 7.5 H9.5 Z"/>
+        <path d="M9.8 7.5 Q11.2 13 7.5 20.5"/>
+        <path d="M14.2 7.5 Q12.8 13 16.5 20.5"/>
+        <line x1="9.6" y1="11.5" x2="14.4" y2="11.5"/>
+        <line x1="9.3" y1="15.5" x2="14.7" y2="15.5"/>
+        <line x1="5.5" y1="20.8" x2="18.5" y2="20.8"/>
+      </symbol>
+
+      <!-- Lifebuoy 救生圈 -->
+      <symbol id="ico-buoy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9"/>
+        <circle cx="12" cy="12" r="4"/>
+        <line x1="9.2" y1="9.2" x2="5.6" y2="5.6"/>
+        <line x1="14.8" y1="9.2" x2="18.4" y2="5.6"/>
+        <line x1="14.8" y1="14.8" x2="18.4" y2="18.4"/>
+        <line x1="9.2" y1="14.8" x2="5.6" y2="18.4"/>
+      </symbol>
+
+      <!-- Waves 海浪 -->
+      <symbol id="ico-waves" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 9.5 Q5 6.8 8 9.5 T14 9.5 T20 9.5 T22 9.5"/>
+        <path d="M2 15.5 Q5 12.8 8 15.5 T14 15.5 T20 15.5 T22 15.5"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="app-shell">
+    <!-- Hero Postcard Header -->
+    <header class="hero">
+      <div class="hero-top-strip">
+        <span class="stamp-badge">
+          <svg class="nautical-ico" width="15" height="15"><use href="#ico-anchor"/></svg>
+          KOBE HARBOR NOTE · 2026
+        </span>
+        <div class="quick-actions">
+          <button type="button" class="quick-btn" id="openHubBtn">
+            <span class="accent-ping"></span>
+            即時交通總覽
+          </button>
+          <button type="button" class="quick-btn secondary" id="openFeeBtn" title="查看五日交通與門票費用明細">
+            ¥ 費用總表
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-art-wrap">
+        <img src="photos/hero_kobe.webp" alt="神戶港塔與美利堅公園日落海港實景" onerror="this.closest('.hero-art-wrap').style.display='none'" />
+      </div>
+
+      <div class="hero-wave-wrap" aria-hidden="true">
+        <svg class="hero-wave-bottom" viewBox="0 0 860 30" preserveAspectRatio="none">
+          <path d="M0,18 Q43,4 86,16 T172,16 T258,16 T344,16 T430,16 T516,16 T602,16 T688,16 T774,16 T860,16 L860,30 L0,30 Z" fill="#ECECD8"/>
+          <path d="M0,18 Q43,4 86,16 T172,16 T258,16 T344,16 T430,16 T516,16 T602,16 T688,16 T774,16 T860,16" fill="none" stroke="#133E87" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-title-row">
+          <svg class="hero-emblem" width="24" height="24" aria-hidden="true"><use href="#ico-helm"/></svg>
+          <h1 class="hero-title">神戶五日行程<span class="accent-dot">・</span>旅手帳</h1>
+          <svg class="hero-emblem" width="24" height="24" aria-hidden="true"><use href="#ico-sailboat"/></svg>
+        </div>
+        <div class="trip-meta-pills">
+          <span class="meta-pill">
+            <svg class="nautical-ico" width="14" height="14" style="color:var(--blue)"><use href="#ico-compass"/></svg>
+            <strong>12/17 (木) – 12/21 (月)</strong>
+          </span>
+          <span class="meta-pill">
+            <svg class="nautical-ico" width="14" height="14" style="color:var(--blue)"><use href="#ico-waves"/></svg>
+            <strong>BR132 進關西 ／ BR175 出神戶</strong>
+          </span>
+          <span class="meta-pill">
+            <svg class="nautical-ico" width="14" height="14" style="color:var(--blue)"><use href="#ico-anchor"/></svg>
+            <strong>Villa Fontaine 三宮・銀水莊 兆樂</strong>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Sticky 5-Day Tab Bar -->
+    <nav class="tabs-sticky" aria-label="每日行程頁籤">
+      <div class="tabs-bar" role="tablist">
+        <button type="button" class="day-tab active" role="tab" aria-selected="true" data-day="1">
+          <span class="tab-day-num">DAY 1</span>
+          <span class="tab-date">12/17 木</span>
+          <span class="tab-tag">抵達神戶三宮</span>
+        </button>
+        <button type="button" class="day-tab" role="tab" aria-selected="false" data-day="2">
+          <span class="tab-day-num">DAY 2</span>
+          <span class="tab-date">12/18 金</span>
+          <span class="tab-tag">神戶歷史港區</span>
+        </button>
+        <button type="button" class="day-tab" role="tab" aria-selected="false" data-day="3">
+          <span class="tab-day-num">DAY 3</span>
+          <span class="tab-date">12/19 土</span>
+          <span class="tab-tag">異人館‧Outlet</span>
+        </button>
+        <button type="button" class="day-tab" role="tab" aria-selected="false" data-day="4">
+          <span class="tab-day-num">DAY 4</span>
+          <span class="tab-date">12/20 日</span>
+          <span class="tab-tag">有馬溫泉</span>
+        </button>
+        <button type="button" class="day-tab" role="tab" aria-selected="false" data-day="5">
+          <span class="tab-day-num">DAY 5</span>
+          <span class="tab-date">12/21 月</span>
+          <span class="tab-tag">返台</span>
+        </button>
+      </div>
+    </nav>
+
+    <main id="itineraryRoot">
+      <!-- ==================== DAY 1 ==================== -->
+      <section class="day-panel active" id="day-1" data-day="1">
+        <div class="mag-page">
+          <div class="mag-header">
+            <div class="mag-course-col">
+              <div class="mag-hex">
+                <span class="mag-hex-label">DAY</span>
+                <span class="mag-hex-num">01</span>
+              </div>
+              <span class="mag-theme-label">三宮・元町</span>
+            </div>
+            <div class="mag-header-right">
+              <div class="mag-meta-row">
+                <div class="mag-week-cell">
+                  <span class="mag-meta-k">week</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>月</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>火</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>水</span>
+                  <span class="mag-wd is-today"><span class="mag-wd-box">✓</span>木</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>金</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>土</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>日</span>
+                </div>
+                <div class="mag-date-cell">
+                  <svg class="nautical-ico" width="14" height="14"><use href="#ico-tower"/></svg>
+                  12/17 · 星期四
+                </div>
+              </div>
+              <div class="mag-title-cell">
+                <div>
+                  <h2 class="mag-heading">關西機場 ➔ 飯店Check-in ➔ 三宮、元町</h2>
+                </div>
+                <svg class="mag-header-emblem" width="46" height="42" viewBox="0 0 60 52" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="30" y1="4" x2="30" y2="9"/><path d="M23 9.5 H37 L35 15 H25 Z"/><path d="M25.5 15 Q28 27 20 42"/><path d="M34.5 15 Q32 27 40 42"/><line x1="25" y1="22" x2="35" y2="22"/><line x1="24" y1="30" x2="36" y2="30"/><path d="M8 45 Q18 41 28 45 T48 45 T56 44"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="mag-body">
+            <!-- D1 Transit 1: BR132 -->
+            <div class="mag-divider">
+              <span class="mag-divider-label">✈️ 長榮航空 BR132</span>
+            </div>
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">08:20</span>
+                <span class="mag-time-end">– 11:45</span>
+                <span class="mag-area-pill deep">去程航班</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">台北桃園 TPE <span class="route-arrow">➔</span> 關西機場 KIX</h3>
+                <div class="mag-transit-meta">
+                  <div><strong>抵達航廈：</strong>關西國際機場第 1 航廈（入境領行李約 45～60 分鐘）</div>
+                </div>
+                <div class="track-bar">
+                  <a class="track-btn" href="https://www.flightaware.com/live/flight/EVA132" target="_blank" rel="noopener noreferrer">
+                    <span class="live-dot"></span> BR132 即時航班追蹤 ↗
+                  </a>
+                  <a class="track-btn alt" href="https://www.kansai-airport.or.jp/tw/" target="_blank" rel="noopener noreferrer">
+                    關西機場官方資訊 ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- D1 Transit 2: Limousine Bus -->
+            <div class="mag-divider">
+              <span class="mag-divider-label">🚌 關西機場利木津巴士</span>
+            </div>
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">12:40</span>
+                <span class="mag-time-end">或 12:55</span>
+                <span class="mag-area-pill">利木津巴士</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">關西機場 <span class="route-arrow">➔</span> 神戶三宮</h3>
+                <div class="mag-fee-line">
+                  <span class="mag-fee-pill"><span class="yen">¥</span>2,200 / 人 · 2 人 ¥4,400</span>
+                  <span class="mag-fee-note">單程成人票價</span>
+                </div>
+                <div class="mag-transit-meta">
+                  <div>關西機場 T1 1F 6 號乘車處 ➔ 神戶三宮（KB2 站牌・Mint 神戶前）</div>
+                  <div>利木津巴士｜往神戶三宮・六甲島方向</div>
+                </div>
+                <div class="timetable-row">
+                  <span class="time-slot">首選 12:40 發 ➔ 13:55 抵</span>
+                  <span class="time-slot">首選 12:55 發 ➔ 14:00 抵</span>
+                  <span class="time-slot backup">備案 13:10 發 ➔ 14:15 抵</span>
+                </div>
+                <div class="track-bar">
+                  <a class="track-btn" href="https://www.kate.co.jp/tcn/timetable/detail/KB" target="_blank" rel="noopener noreferrer">
+                    <span class="live-dot"></span> KATE 官方即時時刻表 ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚶 下車後往東過馬路步行約 5 分鐘</span>
+            </div>
+
+            <!-- D1 Spot 1: Hotel -->
+            <article class="mag-stop">
+              <div class="mag-time-col">
+                <span class="mag-time-start">14:00</span>
+                <span class="mag-time-end">– 14:30</span>
+                <span class="mag-area-pill deep">三宮住宿</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">Hotel Villa Fontaine Kobe Sannomiya</h3>
+                <p class="spot-desc">booking.com 預訂</p>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=Hotel+Villa+Fontaine+Kobe+Sannomiya" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+              <div class="spot-art-box mag-photo-col" data-lightbox-title="Hotel Villa Fontaine Kobe Sannomiya" data-lightbox-credit="">
+                <img src="photos/spot_d1_hotel.jpg" alt="Hotel Villa Fontaine Kobe Sannomiya 客房照片" onerror="this.closest('.spot-art-box').style.display='none';this.closest('.mag-stop').classList.add('no-photo')" />
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚶 步行逛街</span>
+            </div>
+
+            <!-- D1 Spot 2: Shopping Streets -->
+            <article class="mag-stop">
+              <div class="mag-time-col">
+                <span class="mag-time-start">14:30</span>
+                <span class="mag-time-end">– 19:00</span>
+                <span class="mag-area-pill">三宮・元町</span>
+                <svg class="mag-margin-doodle" width="24" height="24" aria-hidden="true"><use href="#ico-anchor"/></svg>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">三宮中心街・元町商店街・G-flat</h3>
+                <p class="spot-desc">可以先去Morozoff Kobe main store吃甜點，逛模型、戶外用品、鬼塚虎、唱片行、Uniqlo、家飾</p>
+                <div class="card-actions">
+                  <a class="action-link" href="https://maps.app.goo.gl/8c2yDb5xPzRAts4j7" target="_blank" rel="noopener noreferrer">📍 Kojitsu Sanso ↗</a>
+                  <a class="action-link" href="https://maps.app.goo.gl/nNzdW4BtFA4UBk679" target="_blank" rel="noopener noreferrer">📍 Onitsuka Tiger 神戶店 ↗</a>
+                  <a class="action-link" href="https://maps.app.goo.gl/JGM29Tk6pjNs2rcZ7" target="_blank" rel="noopener noreferrer">📍 神戶BAL ↗</a>
+                  <a class="action-link" href="https://maps.app.goo.gl/UigvYE5oGMjYhFM59" target="_blank" rel="noopener noreferrer">📍 G-flat ↗</a>
+                </div>
+              </div>
+              <div class="spot-art-box mag-photo-col" data-lightbox-title="三宮中心街・元町商店街・G-flat" data-lightbox-credit="Photo: そらみみ (Soramimi) / Wikimedia Commons (CC BY-SA 4.0)">
+                <img class="pos-top" src="photos/spot_d1_shopping.jpg" alt="神戶元町商店街實景照片" onerror="this.closest('.spot-art-box').style.display='none';this.closest('.mag-stop').classList.add('no-photo')" />
+                <span class="photo-credit-badge">CC BY-SA</span>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚶 步行前往晚餐</span>
+            </div>
+
+            <!-- D1 Spot 3: Akanoren -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">19:30</span>
+                <span class="mag-time-end">– 21:00</span>
+                <span class="mag-area-pill accent">晚餐</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">赤のれん</h3>
+                <p class="spot-desc">楽天ぐるなび預訂</p>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=赤のれん+神戸+三宮" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                  <a class="action-link" href="https://r.gnavi.co.jp/plan/plan-reserve/plan/user/login?rsv_id=PL796356868209153&amp;sc_mid=rsv_reservechange_en_u007" target="_blank" rel="noopener noreferrer">🔖 預約資訊 ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚶 步行前往採買</span>
+            </div>
+
+            <!-- D1 Spot 4: Don Quijote Sannomiya -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">21:10</span>
+                <span class="mag-time-end">– 22:30</span>
+                <span class="mag-area-pill">三宮採買</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">唐吉訶德 三宮店</h3>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=ドン・キホーテ+三宮店" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <div class="mag-divider">
+              <span class="mag-divider-label">🚕 計程車回飯店</span>
+            </div>
+
+            <!-- D1 Transit 3: Taxi back to Hotel -->
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">22:30</span>
+                <span class="mag-area-pill deep">計程車</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">搭計程車回飯店</h3>
+                <div class="mag-transit-meta">
+                  <div>唐吉訶德 三宮店 ➔ Hotel Villa Fontaine Kobe Sannomiya</div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="mag-page-foot">
+            <span>KOBE GUIDEBOOK · DAY 01｜交通 ¥2,200/人（2人 ¥4,400）</span>
+            <span>P.01</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== DAY 2 ==================== -->
+      <section class="day-panel" id="day-2" data-day="2">
+        <div class="mag-page">
+          <div class="mag-header">
+            <div class="mag-course-col">
+              <div class="mag-hex">
+                <span class="mag-hex-label">DAY</span>
+                <span class="mag-hex-num">02</span>
+              </div>
+              <span class="mag-theme-label">神戶歷史港區</span>
+            </div>
+            <div class="mag-header-right">
+              <div class="mag-meta-row">
+                <div class="mag-week-cell">
+                  <span class="mag-meta-k">week</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>月</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>火</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>水</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>木</span>
+                  <span class="mag-wd is-today"><span class="mag-wd-box">✓</span>金</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>土</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>日</span>
+                </div>
+                <div class="mag-date-cell">
+                  <svg class="nautical-ico" width="14" height="14"><use href="#ico-tower"/></svg>
+                  12/18 · 星期五
+                </div>
+              </div>
+              <div class="mag-title-cell">
+                <div>
+                  <h2 class="mag-heading">乙仲通・舊居留地 ➔ 神戶港灣區夜景</h2>
+                </div>
+                <svg class="mag-header-emblem" width="44" height="44" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="27" cy="27" r="20"/><circle cx="27" cy="27" r="15.5" stroke-dasharray="3 3"/><polygon points="27,10 31,23 44,27 31,31 27,44 23,31 10,27 23,23"/><circle cx="27" cy="27" r="2.5"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="mag-body">
+            <!-- D2 Transit 0: Subway Option -->
+            <div class="mag-divider">
+              <span class="mag-divider-label">🚇 步行或地鐵海岸線</span>
+            </div>
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">09:40</span>
+                <span class="mag-time-end">– 10:00</span>
+                <span class="mag-area-pill deep">前往乙仲通</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">Hotel Villa Fontaine <span class="route-arrow">➔</span> 乙仲通</h3>
+                <div class="mag-fee-line">
+                  <span class="mag-fee-pill">地鐵 <span class="yen">¥</span>210 / 人 · 2 人 ¥420</span>
+                  <span class="mag-fee-note">1 站距離（若用步行則 ¥0）</span>
+                </div>
+                <div class="mag-transit-meta">
+                  <div>三宮・花時計前站 ➔ 舊居留地・大丸前站（神戶市營地下鐵海岸線｜往新長田方向）</div>
+                  <div>或從飯店步行約 20 分鐘</div>
+                </div>
+                <div class="track-bar">
+                  <a class="track-btn" href="https://kotsu.city.kobe.lg.jp/subway/timetable1/sannomiya-hanadokeimae/" target="_blank" rel="noopener noreferrer">
+                    <span class="live-dot"></span> 神戶市營地下鐵 海岸線時刻表 ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- D2 Spot 1: cafe & bar anthem -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">10:00</span>
+                <span class="mag-time-end">– 11:30</span>
+                <span class="mag-area-pill accent">乙仲通早餐</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">cafe &amp; bar anthem</h3>
+                <p class="spot-desc">吃早餐、子奇開會</p>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=cafe+%26+bar+anthem+Kobe" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚶 乙仲通散步 ➔ 舊居留地</span>
+            </div>
+
+            <!-- D2 Spot 2: Otsunaka-dori + Kyukyoryuchi -->
+            <article class="mag-stop">
+              <div class="mag-time-col">
+                <span class="mag-time-start">11:30</span>
+                <span class="mag-time-end">– 16:00</span>
+                <span class="mag-area-pill">乙仲通・舊居留地</span>
+                <svg class="mag-margin-doodle" width="24" height="24" aria-hidden="true"><use href="#ico-compass"/></svg>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">乙仲通雜貨 ＆ 舊居留地逛街下午茶</h3>
+                <p class="spot-desc">二手唱片行、相機行、選物店、humanmade、VAGUE KOBE，還有舊居留地的遺跡</p>
+
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=神戸のおみやげ+GoodThings" target="_blank" rel="noopener noreferrer">📍 GoodThings ↗</a>
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=THE+FLAVOR+DESIGN+STORE+KOBE" target="_blank" rel="noopener noreferrer">📍 THE FLAVOR DESIGN ↗</a>
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=Former+Foreign+Settlement+of+Kobe" target="_blank" rel="noopener noreferrer">📍 舊居留地 ↗</a>
+                </div>
+              </div>
+              <div class="spot-art-box mag-photo-col" data-lightbox-title="舊居留地街景" data-lightbox-credit="Photo: 663highland / Wikimedia Commons (CC BY 2.5)">
+                <img src="photos/spot_d3_kyukyoryuchi.jpg" alt="神戶舊居留地街景實景照片" onerror="this.closest('.spot-art-box').style.display='none';this.closest('.mag-stop').classList.add('no-photo')" />
+                <span class="photo-credit-badge">CC BY</span>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">
+                <svg class="nautical-ico" width="13" height="13"><use href="#ico-waves"/></svg>
+                舊居留地沿海岸通往西步行
+              </span>
+            </div>
+
+            <!-- D2 Spot 3: Kobe Maritime Museum -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">16:15</span>
+                <span class="mag-time-end">– 18:00</span>
+                <span class="mag-area-pill deep">美利堅公園</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">神戶海洋博物館（含川崎重工世界）</h3>
+                <div class="mag-fee-line">
+                  <span class="mag-fee-pill">門票 <span class="yen">¥</span>900 / 人 · 2 人 ¥1,800</span>
+                  <span class="mag-fee-note">成人票價</span>
+                </div>
+                <div class="notice-box warn">
+                  <span>⚠️</span>
+                  <span>館內 17:30 停止入館、18:00 閉館，務必於 16:30 前入館參觀。</span>
+                </div>
+                <p class="spot-desc">路過神戶港塔和神戶最低峰</p>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=Kobe+Maritime+Museum" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">神戶港塔 ➔ umie</span>
+            </div>
+
+            <!-- D2 Spot 4: Kobe Port Tower / Meriken Park / umie -->
+            <article class="mag-stop">
+              <div class="mag-time-col">
+                <span class="mag-time-start">18:00</span>
+                <span class="mag-time-end">– 21:00</span>
+                <span class="mag-area-pill accent">神戶港夜景</span>
+                <svg class="mag-margin-doodle" width="24" height="24" aria-hidden="true"><use href="#ico-tower"/></svg>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">神戶港塔・美利堅公園・umie</h3>
+                <p class="spot-desc">Kiddyland、RAGEBLUE、Supersport(變色片+戶外用品)、Uniqlo、3 Coins</p>
+
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=Kobe+Port+Tower" target="_blank" rel="noopener noreferrer">📍 神戶港塔 ↗</a>
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=Kobe+Harborland+umie" target="_blank" rel="noopener noreferrer">📍 umie ↗</a>
+                </div>
+              </div>
+              <div class="spot-art-box mag-photo-col" data-lightbox-title="神戶港塔・美利堅公園・umie" data-lightbox-credit="">
+                <img src="photos/spot_d3_harborland.jpg" alt="神戶港塔與美利堅公園實景照片" onerror="this.closest('.spot-art-box').style.display='none';this.closest('.mag-stop').classList.add('no-photo')" />
+              </div>
+            </article>
+
+            <!-- D2 Transit 1: JR Kobe -> JR Sannomiya -->
+            <div class="mag-divider">
+              <span class="mag-divider-label">🚆 JR 神戶線</span>
+            </div>
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">21:00</span>
+                <span class="mag-time-end">– 21:20</span>
+                <span class="mag-area-pill">JR 神戶線</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">JR 神戶站 <span class="route-arrow">➔</span> JR 三之宮站</h3>
+                <div class="mag-fee-line">
+                  <span class="mag-fee-pill"><span class="yen">¥</span>150 / 人 · 2 人 ¥300</span>
+                  <span class="mag-fee-note">2 站距離</span>
+                </div>
+                <div class="mag-transit-meta">
+                  <div>JR 神戶站 ➔ JR 三之宮站</div>
+                  <div>JR 神戶線｜往三之宮・大阪方向｜新快速／快速／普通皆可</div>
+                </div>
+                <div class="timetable-row">
+                  <span class="time-slot">約每 5～8 分鐘一班（車程 4 分鐘）</span>
+                </div>
+                <div class="track-bar">
+                  <a class="track-btn" href="https://www.jr-odekake.net/" target="_blank" rel="noopener noreferrer">
+                    <span class="live-dot"></span> JR 神戶站 官方時刻表 ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="mag-page-foot">
+            <span>KOBE GUIDEBOOK · DAY 02｜交通＋門票 ¥1,260/人（2人 ¥2,520）</span>
+            <span>P.02</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== DAY 3 ==================== -->
+      <section class="day-panel" id="day-3" data-day="3">
+        <div class="mag-page">
+          <div class="mag-header">
+            <div class="mag-course-col">
+              <div class="mag-hex">
+                <span class="mag-hex-label">DAY</span>
+                <span class="mag-hex-num">03</span>
+              </div>
+              <span class="mag-theme-label">北野・Outlet</span>
+            </div>
+            <div class="mag-header-right">
+              <div class="mag-meta-row">
+                <div class="mag-week-cell">
+                  <span class="mag-meta-k">week</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>月</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>火</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>水</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>木</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>金</span>
+                  <span class="mag-wd is-today"><span class="mag-wd-box">✓</span>土</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>日</span>
+                </div>
+                <div class="mag-date-cell">
+                  <svg class="nautical-ico" width="14" height="14"><use href="#ico-sailboat"/></svg>
+                  12/19 · 星期六
+                </div>
+              </div>
+              <div class="mag-title-cell">
+                <div>
+                  <h2 class="mag-heading">北野異人館 ➔ Outlet ➔ 神戶牛鐵板燒</h2>
+                </div>
+                <svg class="mag-header-emblem" width="46" height="42" viewBox="0 0 60 52" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="29" y1="6" x2="29" y2="34"/><path d="M29 8 L45 30 L29 30 Z"/><path d="M29 14 L16 30 L29 30 Z"/><path d="M12 34.5 H48 L43 41 H17 Z"/><path d="M6 46 Q15 42 24 46 T42 46 T55 45"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="mag-body">
+            <!-- D3 Spot 0: Hanikamu Breakfast -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">08:00</span>
+                <span class="mag-time-end">– 08:45</span>
+                <span class="mag-area-pill accent">三宮早餐</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">Hanikamu（喫茶ハニカム）享用早餐</h3>
+                <div class="card-actions">
+                  <a class="action-link" href="https://maps.app.goo.gl/FXGyBmaHymnqQZzE9" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- D3 Transit 0: CITY LOOP to Kitano -->
+            <div class="mag-divider">
+              <span class="mag-divider-label">🚌 CITY LOOP 觀光巴士</span>
+            </div>
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">08:50</span>
+                <span class="mag-time-end">– 09:02</span>
+                <span class="mag-area-pill deep">CITY LOOP</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">三宮 <span class="route-arrow">➔</span> 北野異人館</h3>
+                <div class="mag-fee-line">
+                  <span class="mag-fee-pill"><span class="yen">¥</span>300 / 人 · 2 人 ¥600</span>
+                  <span class="mag-fee-note">刷 ICOCA／Suica 即可</span>
+                </div>
+                <div class="mag-transit-meta">
+                  <div>CL8「地鐵三宮站前（往北）」➔ CL10「北野異人館」</div>
+                  <div>CITY LOOP 觀光巴士｜往北野異人館方向</div>
+                </div>
+                <div class="timetable-row">
+                  <span class="time-slot">首選 08:50 發 ➔ 09:02 抵</span>
+                  <span class="time-slot backup">備案 09:27 發 ➔ 09:39 抵</span>
+                </div>
+                <div class="track-bar">
+                  <a class="track-btn" href="https://www.shinkibus.co.jp/bus/cityloop/" target="_blank" rel="noopener noreferrer">
+                    <span class="live-dot"></span> CITY LOOP 官方時刻表 ↗
+                  </a>
+                  <a class="track-btn alt" href="https://maps.app.goo.gl/nEP87meNgAZaTzsb7" target="_blank" rel="noopener noreferrer">
+                    📍 搭乘站牌位置 ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- D3 Spot 1: Kitano Ijinkan -->
+            <article class="mag-stop">
+              <div class="mag-time-col">
+                <span class="mag-time-start">09:05</span>
+                <span class="mag-time-end">– 12:25</span>
+                <span class="mag-area-pill">北野山手</span>
+                <svg class="mag-margin-doodle" width="24" height="24" aria-hidden="true"><use href="#ico-compass"/></svg>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">北野異人館街區</h3>
+                <div class="mag-ticket-list">
+                  <div class="mag-ticket-row">
+                    <span class="mag-ticket-name">魚鱗之家（含展望美術館）</span>
+                    <span class="mag-ticket-price"><span class="yen">¥</span>1,100/人 · 2人 ¥2,200</span>
+                  </div>
+                  <div class="mag-ticket-row">
+                    <span class="mag-ticket-name">風見雞之館＋萌黃之館（2 館共通券）</span>
+                    <span class="mag-ticket-price"><span class="yen">¥</span>800/人 · 2人 ¥1,600</span>
+                    <span class="mag-ticket-tip">💡 單買各 ¥500，買 2 館共通券現省 ¥200/人</span>
+                  </div>
+                  <div class="mag-ticket-row">
+                    <span class="mag-ticket-name">北野天滿神社</span>
+                    <span class="mag-ticket-price">免費參觀（¥0）</span>
+                  </div>
+                </div>
+                <p class="spot-desc">北野天滿神社、風見雞之館、萌黃之館、魚鱗之家。</p>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=Kitano+Ijinkan+Kobe" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+              <div class="spot-art-box mag-photo-col" data-lightbox-title="北野異人館街區" data-lightbox-credit="">
+                <img src="photos/spot_d3_kitano.jpg" alt="神戶北野異人館街區實景照片" onerror="this.closest('.spot-art-box').style.display='none';this.closest('.mag-stop').classList.add('no-photo')" />
+              </div>
+            </article>
+
+            <!-- D3 Transit 1: JR Sannomiya -> JR Tarumi -->
+            <div class="mag-divider">
+              <span class="mag-divider-label">🚆 JR 神戶線</span>
+            </div>
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">12:30</span>
+                <span class="mag-time-end">– 13:05</span>
+                <span class="mag-area-pill">JR 神戶線</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">JR 三之宮站 <span class="route-arrow">➔</span> JR 垂水站</h3>
+                <div class="mag-fee-line">
+                  <span class="mag-fee-pill"><span class="yen">¥</span>320 / 人 · 2 人 ¥640</span>
+                  <span class="mag-fee-note">搭乘快速／普通列車</span>
+                </div>
+                <div class="mag-transit-meta">
+                  <div>JR 三之宮站 ➔ JR 垂水站</div>
+                  <div>JR 神戶線｜往西明石・姬路方向｜快速／普通</div>
+                </div>
+                <div class="notice-box warn">
+                  <span>⚠️</span>
+                  <span>請勿搭「新快速」，不停靠垂水站！</span>
+                </div>
+                <div class="timetable-row">
+                  <span class="time-slot">12:40 發（快速）➔ 12:57 抵</span>
+                  <span class="time-slot backup">12:46 發（普通）➔ 13:07 抵</span>
+                  <span class="time-slot">12:55 發（快速）➔ 13:12 抵</span>
+                </div>
+                <div class="track-bar">
+                  <a class="track-btn" href="https://www.jr-odekake.net/" target="_blank" rel="noopener noreferrer">
+                    <span class="live-dot"></span> JR 三之宮站 官方時刻表 ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚶 JR 垂水站出站往南步行約 9 分鐘</span>
+            </div>
+
+            <!-- D3 Spot 2: Mitsui Outlet Park -->
+            <article class="mag-stop">
+              <div class="mag-time-col">
+                <span class="mag-time-start">13:05</span>
+                <span class="mag-time-end">– 18:00</span>
+                <span class="mag-area-pill">垂水海濱</span>
+                <svg class="mag-margin-doodle" width="24" height="24" aria-hidden="true"><use href="#ico-sailboat"/></svg>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">MITSUI OUTLET PARK</h3>
+                <p class="spot-desc">mont-bell、ORiental TRaffic、URBAN RESEARCH、Beams、UNITED ARROWS、and ST。</p>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=MITSUI+OUTLET+PARK+MARINE+PIA+KOBE" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+              <div class="spot-art-box mag-photo-col" data-lightbox-title="MITSUI OUTLET PARK" data-lightbox-credit="">
+                <img src="photos/spot_d2_outlet.jpg" alt="MITSUI OUTLET PARK 實景照片" onerror="this.closest('.spot-art-box').style.display='none';this.closest('.mag-stop').classList.add('no-photo')" />
+              </div>
+            </article>
+
+            <!-- D3 Transit 2: JR Tarumi -> JR Sannomiya -->
+            <div class="mag-divider">
+              <span class="mag-divider-label">🚆 JR 神戶線（18:00 離開步行約 9 分鐘至垂水站）</span>
+            </div>
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">18:00</span>
+                <span class="mag-time-end">– 18:45</span>
+                <span class="mag-area-pill">JR 神戶線</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">JR 垂水站 <span class="route-arrow">➔</span> JR 三之宮站</h3>
+                <div class="mag-fee-line">
+                  <span class="mag-fee-pill"><span class="yen">¥</span>320 / 人 · 2 人 ¥640</span>
+                  <span class="mag-fee-note">搭乘快速／普通列車</span>
+                </div>
+                <div class="mag-transit-meta">
+                  <div>JR 垂水站 ➔ JR 三之宮站（西口）</div>
+                  <div>JR 神戶線｜往大阪・京都方向｜快速／普通</div>
+                </div>
+                <div class="timetable-row">
+                  <span class="time-slot">18:05 發（快速）➔ 18:22 抵</span>
+                  <span class="time-slot backup">18:10 發（普通）➔ 18:32 抵</span>
+                  <span class="time-slot">18:20 發（快速）➔ 18:37 抵</span>
+                </div>
+                <div class="track-bar">
+                  <a class="track-btn" href="https://www.jr-odekake.net/" target="_blank" rel="noopener noreferrer">
+                    <span class="live-dot"></span> JR 垂水站 官方時刻表 ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚶 JR 三之宮站西口步行約 3～4 分鐘至 Rainbow Plaza 8F</span>
+            </div>
+
+            <!-- D3 Spot 3: Setsugekka Honten Dinner -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">19:00</span>
+                <span class="mag-time-end">– 20:45</span>
+                <span class="mag-area-pill accent">神戶牛晚餐</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">雪月花 本店（神戶牛鐵板燒晚餐）</h3>
+                <p class="spot-desc">已訂位｜位於三宮站西口旁「レインボープラザビル 8F」（1F 為 YEBISU BAR，從 7-Eleven 與藥局之間入口搭電梯上樓）➔ 餐後步行約 8 分鐘回飯店休息。</p>
+                <div class="card-actions">
+                  <a class="action-link" href="https://maps.app.goo.gl/PPyoBBvyCiAmn8Rk9" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                  <a class="action-link" href="https://www.tablecheck.com/zh-TW/reservations/C3R9JH" target="_blank" rel="noopener noreferrer">🔖 預約資訊 ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="mag-page-foot">
+            <span>KOBE GUIDEBOOK · DAY 03｜交通＋門票 ¥2,840/人（2人 ¥5,680）</span>
+            <span>P.03</span>
+          </div>
+        </div>
+      </section>
+      <!-- ==================== DAY 4 ==================== -->
+      <section class="day-panel" id="day-4" data-day="4">
+        <div class="mag-page">
+          <div class="mag-header">
+            <div class="mag-course-col">
+              <div class="mag-hex">
+                <span class="mag-hex-label">DAY</span>
+                <span class="mag-hex-num">04</span>
+              </div>
+              <span class="mag-theme-label">有馬溫泉</span>
+            </div>
+            <div class="mag-header-right">
+              <div class="mag-meta-row">
+                <div class="mag-week-cell">
+                  <span class="mag-meta-k">week</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>月</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>火</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>水</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>木</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>金</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>土</span>
+                  <span class="mag-wd is-today"><span class="mag-wd-box">✓</span>日</span>
+                </div>
+                <div class="mag-date-cell">
+                  <svg class="nautical-ico" width="14" height="14"><use href="#ico-helm"/></svg>
+                  12/20 · 星期日
+                </div>
+              </div>
+              <div class="mag-title-cell">
+                <div>
+                  <h2 class="mag-heading">三宮早餐逛街 ➔ 有馬溫泉</h2>
+                </div>
+                <svg class="mag-header-emblem" width="44" height="44" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="27" cy="27" r="14"/><circle cx="27" cy="27" r="4.5"/><line x1="27" y1="6" x2="27" y2="22.5"/><line x1="27" y1="31.5" x2="27" y2="48"/><line x1="6" y1="27" x2="22.5" y2="27"/><line x1="31.5" y1="27" x2="48" y2="27"/><line x1="12" y1="12" x2="23.8" y2="23.8"/><line x1="30.2" y1="30.2" x2="42" y2="42"/><line x1="42" y1="12" x2="30.2" y2="23.8"/><line x1="23.8" y1="30.2" x2="12" y2="42"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="mag-body">
+            <!-- D4 Spot 0: Check-out & Luggage -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">08:15</span>
+                <span class="mag-area-pill deep">退房出發</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">退房寄放行李 ＋ 步行出發</h3>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚶 步行約 15 分鐘</span>
+            </div>
+
+            <!-- D4 Spot 1: Nishimura Coffee Nakayamate -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">08:35</span>
+                <span class="mag-time-end">– 09:40</span>
+                <span class="mag-area-pill accent">三宮早餐</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">西村咖啡 中山手本店 早餐</h3>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=神戸にしむら珈琲店+中山手本店" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚶 步行約 5 分鐘</span>
+            </div>
+
+            <!-- D4 Spot 2: Ikuta Shrine -->
+            <article class="mag-stop">
+              <div class="mag-time-col">
+                <span class="mag-time-start">09:45</span>
+                <span class="mag-time-end">– 10:25</span>
+                <span class="mag-area-pill">三宮參拜</span>
+                <svg class="mag-margin-doodle" width="24" height="24" aria-hidden="true"><use href="#ico-helm"/></svg>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">生田神社</h3>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=Ikuta+Shrine+Kobe" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+              <div class="spot-art-box mag-photo-col" data-lightbox-title="生田神社" data-lightbox-credit="Photo: Saigen Jiro / Wikimedia Commons (CC0)">
+                <img src="photos/spot_d4_ikuta.jpg" alt="神戶生田神社實景照片" onerror="this.closest('.spot-art-box').style.display='none';this.closest('.mag-stop').classList.add('no-photo')" />
+                <span class="photo-credit-badge">CC0</span>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚶 往南步行約 5 分鐘</span>
+            </div>
+
+            <!-- D4 Spot 3: Sannomiya Center Gai -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">10:30</span>
+                <span class="mag-time-end">– 11:30</span>
+                <span class="mag-area-pill">三宮逛街</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">三宮中心街最後一逛</h3>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=Kobe+Sannomiya+Center+Gai" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚶 步行前往神戶阪急新館</span>
+            </div>
+
+            <!-- D4 Spot 4: Kobe LOFT -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">11:30</span>
+                <span class="mag-time-end">– 12:55</span>
+                <span class="mag-area-pill">神戶阪急</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">神戶 LOFT（神戶阪急百貨 新館 4 樓）</h3>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=神戸ロフト+神戸阪急+新館" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚶 步行約 5 分鐘回飯店</span>
+            </div>
+
+            <!-- D4 Spot 5: Pick up Luggage -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">13:00</span>
+                <span class="mag-time-end">– 13:15</span>
+                <span class="mag-area-pill deep">取回行李</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">返回飯店領取行李</h3>
+              </div>
+            </article>
+            <!-- D4 Transit 1: Sannomiya -> Arima Onsen -->
+            <div class="mag-divider">
+              <span class="mag-divider-label">🚌 神姬巴士特急</span>
+            </div>
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">13:30</span>
+                <span class="mag-time-end">– 14:00</span>
+                <span class="mag-area-pill">特急巴士</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">三宮巴士總站 <span class="route-arrow">➔</span> 有馬溫泉（太閤橋）</h3>
+                <div class="mag-fee-line">
+                  <span class="mag-fee-pill"><span class="yen">¥</span>600 / 人 · 2 人 ¥1,200</span>
+                  <span class="mag-fee-note">單程成人票價</span>
+                </div>
+                <div class="mag-transit-meta">
+                  <div>三宮巴士總站（Mint 神戶 1F）➔ 有馬溫泉（太閤橋）</div>
+                  <div>神姬巴士特急／JR 有馬 Express｜往有馬溫泉方向</div>
+                </div>
+                <div class="timetable-row">
+                  <span class="time-slot">首選・神姬巴士特急 13:30 發 ➔ 14:00 抵</span>
+                  <span class="time-slot backup">備案・JR 有馬Express 13:25 發 ➔ 13:55 抵</span>
+                  <span class="time-slot backup">備案・JR 有馬Express 13:50 發 ➔ 14:20 抵</span>
+                </div>
+                <div class="track-bar">
+                  <a class="track-btn" href="https://navi.shinkibus.jp/" target="_blank" rel="noopener noreferrer">
+                    <span class="live-dot"></span> 神姬巴士 NAVI 即時公車動態 ↗
+                  </a>
+                  <a class="track-btn alt" href="https://www.nishinihonjrbus.co.jp/trans/lp/arima/" target="_blank" rel="noopener noreferrer">
+                    備案：西日本JR巴士 有馬Express ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- D4 Spot 3: Ginsuiso Choraku -->
+            <article class="mag-stop">
+              <div class="mag-time-col">
+                <span class="mag-time-start">14:30</span>
+                <span class="mag-area-pill deep">溫泉旅館</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">銀水莊 兆樂 Check-in</h3>
+                <p class="spot-desc">抵達「有馬溫泉（太閤橋）」站牌後撥電話給銀水莊 兆樂（078-904-0666），搭飯店免費接駁車上山（約 3–5 分鐘）辦理 Check-in</p>
+                <div class="card-actions">
+                  <a class="action-link phone" href="tel:0789040666">📞 撥打接駁專線 078-904-0666</a>
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=銀水荘+兆楽+有馬温泉" target="_blank" rel="noopener noreferrer">📍 Google Maps ↗</a>
+                </div>
+              </div>
+              <div class="spot-art-box mag-photo-col" data-lightbox-title="銀水莊 兆樂" data-lightbox-credit="">
+                <img src="photos/spot_d4_choraku.jpg" alt="銀水莊 兆樂和室客房照片" onerror="this.closest('.spot-art-box').style.display='none';this.closest('.mag-stop').classList.add('no-photo')" />
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚐 飯店接駁車送至溫泉街</span>
+            </div>
+
+            <!-- D4 Spot 4: Arima Onsen Street -->
+            <article class="mag-stop">
+              <div class="mag-time-col">
+                <span class="mag-time-start">15:00</span>
+                <span class="mag-time-end">– 17:00</span>
+                <span class="mag-area-pill">有馬溫泉街</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">逛有馬溫泉街</h3>
+                <p class="spot-desc">請飯店接駁車送至溫泉街</p>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=Arima+Onsen+Yumotosaka" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+              <div class="spot-art-box mag-photo-col" data-lightbox-title="有馬溫泉街（湯本坂）" data-lightbox-credit="Photo: 663highland / Wikimedia Commons (CC BY 2.5)">
+                <img src="photos/spot_d4_arima.jpg" alt="有馬溫泉湯本坂老街實景照片" onerror="this.closest('.spot-art-box').style.display='none';this.closest('.mag-stop').classList.add('no-photo')" />
+                <span class="photo-credit-badge">CC BY</span>
+              </div>
+            </article>
+
+            <div class="mag-divider walk">
+              <span class="mag-divider-label">🚐 返回銀水莊 兆樂</span>
+            </div>
+
+            <!-- D4 Spot 5: Ginsuiso Choraku Kobe Beef Kaiseki Dinner -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">19:00</span>
+                <span class="mag-area-pill accent">懷石晚餐</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">銀水莊 兆樂・神戶牛懷石料理</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="mag-page-foot">
+            <span>KOBE GUIDEBOOK · DAY 04｜交通 ¥600/人（2人 ¥1,200）</span>
+            <span>P.04</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== DAY 5 ==================== -->
+      <section class="day-panel" id="day-5" data-day="5">
+        <div class="mag-page">
+          <div class="mag-header">
+            <div class="mag-course-col">
+              <div class="mag-hex">
+                <span class="mag-hex-label">DAY</span>
+                <span class="mag-hex-num">05</span>
+              </div>
+              <span class="mag-theme-label">機場・返台</span>
+            </div>
+            <div class="mag-header-right">
+              <div class="mag-meta-row">
+                <div class="mag-week-cell">
+                  <span class="mag-meta-k">week</span>
+                  <span class="mag-wd is-today"><span class="mag-wd-box">✓</span>月</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>火</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>水</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>木</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>金</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>土</span>
+                  <span class="mag-wd"><span class="mag-wd-box"></span>日</span>
+                </div>
+                <div class="mag-date-cell">
+                  <svg class="nautical-ico" width="14" height="14"><use href="#ico-anchor"/></svg>
+                  12/21 · 星期一
+                </div>
+              </div>
+              <div class="mag-title-cell">
+                <div>
+                  <h2 class="mag-heading">有馬溫泉 ➔ 神戶機場寄行李 ➔ 神戶動物王國 ➔ 返台</h2>
+                </div>
+                <svg class="mag-header-emblem" width="44" height="44" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="27" cy="11" r="4"/><line x1="27" y1="15" x2="27" y2="41"/><line x1="18" y1="21" x2="36" y2="21"/><path d="M13 28 a14 14 0 0 0 28 0"/><path d="M8 47 Q17 43 26 47 T46 47"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="mag-body">
+            <!-- D5 Spot 1: Arima Check-out + Lunch -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">11:00</span>
+                <span class="mag-time-end">– 12:00</span>
+                <span class="mag-area-pill">有馬溫泉街</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">銀水莊 兆樂 Check-out ＆ 有馬溫泉街散步、午餐採買</h3>
+                <p class="spot-desc">11:00 Check-out（請接駁車送至溫泉街，行李可寄放車站投幣式置物櫃或請飯店代送至車站）。11:00–12:00 有馬溫泉街散步、吃午餐與採買</p>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=有馬温泉+太閤橋+バス停" target="_blank" rel="noopener noreferrer">📍 太閤橋巴士站牌位置 ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- D5 Transit 1: Arima -> Kobe Airport Direct Express Bus -->
+            <div class="mag-divider">
+              <span class="mag-divider-label">🚌 神姬巴士【特急】直達</span>
+            </div>
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">12:30</span>
+                <span class="mag-time-end">– 13:28</span>
+                <span class="mag-area-pill">直達特急</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">有馬溫泉（太閤橋）<span class="route-arrow">➔</span> 神戶機場（第 1 航廈）</h3>
+                <div class="mag-fee-line">
+                  <span class="mag-fee-pill"><span class="yen">¥</span>810 / 人 · 2 人 ¥1,620</span>
+                  <span class="mag-fee-note">免轉車直達神戶機場 T1</span>
+                </div>
+                <div class="mag-transit-meta">
+                  <div>有馬溫泉（太閤橋）➔ 神戶機場（第 1 航廈）</div>
+                  <div>神姬巴士特急｜往神戶機場方向（直達免轉車）</div>
+                </div>
+                <div class="timetable-row">
+                  <span class="time-slot">首選 12:30 發 ➔ 13:28 抵</span>
+                  <span class="time-slot backup">備案 12:00 發 ➔ 12:57 抵</span>
+                  <span class="time-slot backup">備案 13:00 發 ➔ 13:58 抵</span>
+                </div>
+                <div class="track-bar">
+                  <a class="track-btn" href="https://www.shinkibus.co.jp/sys/timetables/387/download" target="_blank" rel="noopener noreferrer">
+                    <span class="live-dot"></span> 神姬巴士官方時刻表 ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- D5 Spot 2: Kobe Airport Luggage Storage -->
+            <article class="mag-stop no-photo">
+              <div class="mag-time-col">
+                <span class="mag-time-start">13:30</span>
+                <span class="mag-time-end">– 13:50</span>
+                <span class="mag-area-pill deep">神戶機場</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">神戶機場第 1 航廈寄放行李</h3>
+                <p class="spot-desc">抵達第 1 航廈後，先將大件行李寄放於航廈內的投幣式大型置物櫃</p>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.kairport.co.jp/" target="_blank" rel="noopener noreferrer">🛫 神戶機場官網 ↗</a>
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=Kobe+Airport" target="_blank" rel="noopener noreferrer">📍 Google Maps ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- D5 Transit 2: Port Liner Outbound -->
+            <div class="mag-divider">
+              <span class="mag-divider-label">🚝 Port Liner 港灣人工島線</span>
+            </div>
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">13:50</span>
+                <span class="mag-time-end">– 14:00</span>
+                <span class="mag-area-pill">Port Liner</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">神戶機場站 <span class="route-arrow">➔</span> 計算科學中心（神戶動物王國）站</h3>
+                <div class="mag-fee-line">
+                  <span class="mag-fee-pill">單程 <span class="yen">¥</span>250 / 人 · 2 人 ¥500</span>
+                  <span class="mag-fee-note">往返共 ¥500 / 人（2 人 ¥1,000）</span>
+                </div>
+                <div class="mag-transit-meta">
+                  <div>神戶機場站 ➔ 計算科學中心（神戶動物王國）站</div>
+                  <div>Port Liner 港灣人工島線｜往三宮方向｜全車種皆停靠</div>
+                </div>
+                <div class="timetable-row">
+                  <span class="time-slot">13:45 發 ➔ 13:49 抵</span>
+                  <span class="time-slot">13:51 發 ➔ 13:55 抵</span>
+                  <span class="time-slot">13:54 發 ➔ 13:58 抵</span>
+                </div>
+                <div class="track-bar">
+                  <a class="track-btn" href="https://www.knt-liner.co.jp/" target="_blank" rel="noopener noreferrer">
+                    <span class="live-dot"></span> Port Liner 官方運行情報＆時刻 ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- D5 Spot 3: Kobe Animal Kingdom -->
+            <article class="mag-stop">
+              <div class="mag-time-col">
+                <span class="mag-time-start">14:00</span>
+                <span class="mag-time-end">– 15:45</span>
+                <span class="mag-area-pill">港灣人工島</span>
+                <svg class="mag-margin-doodle" width="24" height="24" aria-hidden="true"><use href="#ico-buoy"/></svg>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="spot-title">神戶動物王國</h3>
+                <div class="mag-fee-line">
+                  <span class="mag-fee-pill">門票 <span class="yen">¥</span>2,400 / 人 · 2 人 ¥4,800</span>
+                  <span class="mag-fee-note">成人入園門票</span>
+                </div>
+                <div class="card-actions">
+                  <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=Kobe+Animal+Kingdom" target="_blank" rel="noopener noreferrer">📍 Google Maps 導航 ↗</a>
+                </div>
+              </div>
+              <div class="spot-art-box mag-photo-col" data-lightbox-title="神戶動物王國" data-lightbox-credit="">
+                <img class="pos-top" src="photos/spot_d5_animal.jpg" alt="神戶動物王國鯨頭鸛照片" onerror="this.closest('.spot-art-box').style.display='none';this.closest('.mag-stop').classList.add('no-photo')" />
+              </div>
+            </article>
+
+            <!-- D5 Transit 3: Port Liner Return -->
+            <div class="mag-divider">
+              <span class="mag-divider-label">🚝 Port Liner 港灣人工島線</span>
+            </div>
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">15:45</span>
+                <span class="mag-time-end">– 16:00</span>
+                <span class="mag-area-pill">Port Liner</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">計算科學中心站 <span class="route-arrow">➔</span> 神戶機場站</h3>
+                <div class="mag-fee-line">
+                  <span class="mag-fee-pill">單程 <span class="yen">¥</span>250 / 人 · 2 人 ¥500</span>
+                  <span class="mag-fee-note">Port Liner 往返合計 ¥500/人</span>
+                </div>
+                <div class="mag-transit-meta">
+                  <div>計算科學中心站 ➔ 神戶機場站</div>
+                  <div>Port Liner 港灣人工島線｜往神戶機場方向｜全車種皆停靠</div>
+                </div>
+                <div class="timetable-row">
+                  <span class="time-slot">15:42 發 ➔ 15:46 抵</span>
+                  <span class="time-slot">15:49 發 ➔ 15:53 抵</span>
+                  <span class="time-slot">15:54 發 ➔ 15:58 抵</span>
+                </div>
+                <div class="track-bar">
+                  <a class="track-btn" href="https://www.knt-liner.co.jp/" target="_blank" rel="noopener noreferrer">
+                    <span class="live-dot"></span> Port Liner 官方運行情報＆時刻 ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- D5 Transit 4: BR175 Flight Home -->
+            <div class="mag-divider">
+              <span class="mag-divider-label">✈️ 長榮航空 BR175</span>
+            </div>
+            <article class="mag-transit-row">
+              <div class="mag-time-col">
+                <span class="mag-time-start">19:00</span>
+                <span class="mag-time-end">– 21:15</span>
+                <span class="mag-area-pill deep">回程航班</span>
+              </div>
+              <div class="mag-content-col">
+                <h3 class="mag-transit-heading">神戶機場 UKB <span class="route-arrow">➔</span> 台北桃園 TPE</h3>
+                <div class="mag-transit-meta">
+                  <div><strong>抵達台北：</strong>21:15 返抵台北桃園機場</div>
+                </div>
+                <div class="track-bar">
+                  <a class="track-btn" href="https://www.flightaware.com/live/flight/EVA175" target="_blank" rel="noopener noreferrer">
+                    <span class="live-dot"></span> BR175 即時航班追蹤 ↗
+                  </a>
+                  <a class="track-btn alt" href="https://www.kairport.co.jp/" target="_blank" rel="noopener noreferrer">
+                    神戶機場官方航班起降 ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="mag-page-foot">
+            <span>KOBE GUIDEBOOK · DAY 05｜交通＋門票 ¥3,710/人（2人 ¥7,420）</span>
+            <span>P.05</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Prev / Next Day Pager -->
+      <div class="day-pager">
+        <button type="button" class="pager-btn" id="prevDayBtn">← 上一天</button>
+        <span id="pagerLabel" style="font-size:13px;font-weight:800;color:var(--navy);display:inline-flex;align-items:center;gap:6px;">
+          <svg class="nautical-ico" width="15" height="15" style="color:var(--blue)"><use href="#ico-buoy"/></svg>
+          <span id="pagerText">DAY 1 / 5</span>
+        </span>
+        <button type="button" class="pager-btn" id="nextDayBtn">下一天 →</button>
+      </div>
+    </main>
+
+    <footer class="page-footer">
+      <div class="footer-harbor-icons" aria-hidden="true">
+        <svg width="20" height="20"><use href="#ico-anchor"/></svg>
+        <span class="dot-sep"></span>
+        <svg width="20" height="20"><use href="#ico-helm"/></svg>
+        <span class="dot-sep"></span>
+        <svg width="20" height="20"><use href="#ico-sailboat"/></svg>
+        <span class="dot-sep"></span>
+        <svg width="20" height="20"><use href="#ico-tower"/></svg>
+      </div>
+      Kobe Harbor Travel Guidebook · 神戶五日漫遊行程手冊<br/>
+      景點實景攝影來源：Wikimedia Commons 開源授權圖庫（CC BY / CC BY-SA / CC0 / Public Domain），點擊照片可查看作者與授權資訊。
+    </footer>
+  </div>
+
+  <!-- Live Transit Hub Modal -->
+  <div class="modal-backdrop" id="hubModal" role="dialog" aria-modal="true" aria-labelledby="hubModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 class="modal-title" id="hubModalTitle">
+          <svg width="20" height="20" style="color:var(--blue)"><use href="#ico-compass"/></svg>
+          神戶五日・即時交通追蹤總覽
+        </h2>
+        <button type="button" class="modal-close" id="closeHubBtn" aria-label="關閉">×</button>
+      </div>
+      <div class="hub-list">
+        <a class="hub-item" href="https://www.flightaware.com/live/flight/EVA132" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="hub-item-title">✈️ 長榮航空 BR132（12/17 台北 ➔ 關西）</div>
+            <div class="hub-item-sub">FlightAware 即時起降與登機門動態</div>
+          </div>
+          <span class="hub-go">追蹤 ↗</span>
+        </a>
+        <a class="hub-item" href="https://www.kate.co.jp/tcn/timetable/detail/KB" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="hub-item-title">🚌 關西機場利木津巴士（KATE 往神戶三宮）</div>
+            <div class="hub-item-sub">關西空港交通官方時刻表與乘車處資訊</div>
+          </div>
+          <span class="hub-go">查看 ↗</span>
+        </a>
+        <a class="hub-item" href="https://kotsu.city.kobe.lg.jp/subway/timetable1/sannomiya-hanadokeimae/" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="hub-item-title">🚇 神戶市營地下鐵 海岸線（三宮・花時計前）</div>
+            <div class="hub-item-sub">神戶市交通局官方時刻表</div>
+          </div>
+          <span class="hub-go">查看 ↗</span>
+        </a>
+        <a class="hub-item" href="https://www.shinkibus.co.jp/bus/cityloop/" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="hub-item-title">🚌 神戶 CITY LOOP 觀光巴士（12/19 三宮 ➔ 北野異人館）</div>
+            <div class="hub-item-sub">神姬巴士官方 CITY LOOP 時刻表與站牌資訊</div>
+          </div>
+          <span class="hub-go">查看 ↗</span>
+        </a>
+        <a class="hub-item" href="https://www.jr-odekake.net/" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="hub-item-title">🚆 JR 西日本 官方時刻表查詢（神戶・三之宮・垂水）</div>
+            <div class="hub-item-sub">JRおでかけネット官方時刻與路線查詢</div>
+          </div>
+          <span class="hub-go">時刻表 ↗</span>
+        </a>
+        <a class="hub-item" href="https://navi.shinkibus.jp/" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="hub-item-title">🚌 神姬巴士 NAVI（12/20 三宮 ➔ 有馬溫泉）</div>
+            <div class="hub-item-sub">神姬巴士官方公車即時動態（バスロケ）與時刻查詢</div>
+          </div>
+          <span class="hub-go">即時看 ↗</span>
+        </a>
+        <a class="hub-item" href="https://www.shinkibus.co.jp/sys/timetables/387/download" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="hub-item-title">🚌 神姬巴士官方時刻表（12/21 有馬溫泉 ➔ 神戶機場特急）</div>
+            <div class="hub-item-sub">有馬溫泉直達神戶機場特急巴士時刻表下載</div>
+          </div>
+          <span class="hub-go">時刻表 ↗</span>
+        </a>
+        <a class="hub-item" href="https://www.nishinihonjrbus.co.jp/trans/lp/arima/" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="hub-item-title">🚌 西日本 JR 巴士 有馬 Express 號（12/20 備案）</div>
+            <div class="hub-item-sub">三宮 ➔ 有馬溫泉官方高速巴士時刻與運行資訊</div>
+          </div>
+          <span class="hub-go">查看 ↗</span>
+        </a>
+        <a class="hub-item" href="https://www.knt-liner.co.jp/" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="hub-item-title">🚝 Port Liner 港灣人工島線（神戶機場 ⇄ 神戶動物王國）</div>
+            <div class="hub-item-sub">神戶新交通官方即時運行情報與時刻表</div>
+          </div>
+          <span class="hub-go">查看 ↗</span>
+        </a>
+        <a class="hub-item" href="https://www.flightaware.com/live/flight/EVA175" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="hub-item-title">✈️ 長榮航空 BR175（12/21 神戶 ➔ 台北）</div>
+            <div class="hub-item-sub">FlightAware 即時航班追蹤＋神戶機場起降資訊</div>
+          </div>
+          <span class="hub-go">追蹤 ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fee Summary Modal -->
+  <div class="modal-backdrop" id="feeModal" role="dialog" aria-modal="true" aria-labelledby="feeModalTitle">
+    <div class="modal-card" style="max-width: 760px;">
+      <div class="modal-head">
+        <h2 class="modal-title" id="feeModalTitle">
+          <svg width="19" height="19" style="color:var(--blue)"><use href="#ico-compass"/></svg>
+          神戶五日・交通與景點費用總表
+        </h2>
+        <button type="button" class="modal-close" id="closeFeeBtn" aria-label="關閉">×</button>
+      </div>
+
+      <div class="fee-summary-cards">
+        <div class="fee-sum-box">
+          <div class="fee-sum-label">交通費用小計（9 項）</div>
+          <div class="fee-sum-val">¥5,410 / 人</div>
+          <div class="fee-sum-sub">2 人合計 ¥10,820</div>
+        </div>
+        <div class="fee-sum-box">
+          <div class="fee-sum-label">景點門票小計（5 項）</div>
+          <div class="fee-sum-val">¥5,200 / 人</div>
+          <div class="fee-sum-sub">2 人合計 ¥10,400</div>
+        </div>
+        <div class="fee-sum-box total">
+          <div class="fee-sum-label">交通＋門票五日總計</div>
+          <div class="fee-sum-val">¥10,610 / 人</div>
+          <div class="fee-sum-sub">2 人合計 ¥21,220</div>
+        </div>
+      </div>
+
+      <div class="fee-sec-title">
+        <span>🚆 交通費用明細</span>
+        <span style="font-size:12px;font-weight:700;color:var(--ink-soft);">小計：¥5,410/人（2 人 ¥10,820）</span>
+      </div>
+      <div class="fee-table-wrap">
+        <table class="fee-table">
+          <thead>
+            <tr>
+              <th>日期</th>
+              <th>移動區段與交通工具</th>
+              <th style="text-align:right;">單人車資</th>
+              <th style="text-align:right;">2 人合計</th>
+              <th>備註</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="white-space:nowrap;">12/17 (木)</td>
+              <td>關西機場 ➔ 神戶三宮（利木津巴士）</td>
+              <td class="num">¥2,200</td>
+              <td class="num">¥4,400</td>
+              <td class="note">單程成人票價</td>
+            </tr>
+            <tr>
+              <td style="white-space:nowrap;">12/18 (金)</td>
+              <td>三宮・花時計前 ➔ 舊居留地・大丸前（地鐵海岸線）</td>
+              <td class="num">¥210</td>
+              <td class="num">¥420</td>
+              <td class="note">1 站距離（若用步行則 ¥0）</td>
+            </tr>
+            <tr>
+              <td style="white-space:nowrap;">12/18 (金)</td>
+              <td>JR 神戶站 ➔ JR 三之宮站（JR 神戶線）</td>
+              <td class="num">¥150</td>
+              <td class="num">¥300</td>
+              <td class="note">2 站距離</td>
+            </tr>
+            <tr>
+              <td style="white-space:nowrap;">12/19 (土)</td>
+              <td>CL8 地鐵三宮站前（往北）➔ CL10 北野異人館（CITY LOOP）</td>
+              <td class="num">¥300</td>
+              <td class="num">¥600</td>
+              <td class="note">單程成人票價（刷 ICOCA／Suica）</td>
+            </tr>
+            <tr>
+              <td style="white-space:nowrap;">12/19 (土)</td>
+              <td>JR 三之宮站 ➔ JR 垂水站（JR 神戶線）</td>
+              <td class="num">¥320</td>
+              <td class="num">¥640</td>
+              <td class="note">搭乘快速／普通列車（勿搭新快速）</td>
+            </tr>
+            <tr>
+              <td style="white-space:nowrap;">12/19 (土)</td>
+              <td>JR 垂水站 ➔ JR 三之宮站（JR 神戶線）</td>
+              <td class="num">¥320</td>
+              <td class="num">¥640</td>
+              <td class="note">搭乘快速／普通列車</td>
+            </tr>
+            <tr>
+              <td style="white-space:nowrap;">12/20 (日)</td>
+              <td>三宮巴士總站 ➔ 有馬溫泉（神姬巴士特急）</td>
+              <td class="num">¥600</td>
+              <td class="num">¥1,200</td>
+              <td class="note">單程成人票價</td>
+            </tr>
+            <tr>
+              <td style="white-space:nowrap;">12/21 (月)</td>
+              <td>有馬溫泉 ➔ 神戶機場（神姬巴士特急直達）</td>
+              <td class="num">¥810</td>
+              <td class="num">¥1,620</td>
+              <td class="note">免轉車直達神戶機場 T1</td>
+            </tr>
+            <tr>
+              <td style="white-space:nowrap;">12/21 (月)</td>
+              <td>神戶機場 ⇄ 計算科學中心（Port Liner 往返）</td>
+              <td class="num">¥500</td>
+              <td class="num">¥1,000</td>
+              <td class="note">單程 ¥250 × 2 趟（往返動物王國）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="fee-sec-title">
+        <span>🎟️ 景點門票明細</span>
+        <span style="font-size:12px;font-weight:700;color:var(--ink-soft);">小計：¥5,200/人（2 人 ¥10,400）</span>
+      </div>
+      <div class="fee-table-wrap">
+        <table class="fee-table">
+          <thead>
+            <tr>
+              <th>日期</th>
+              <th>景點名稱</th>
+              <th style="text-align:right;">單人門票</th>
+              <th style="text-align:right;">2 人合計</th>
+              <th>購票與優惠備註</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="white-space:nowrap;">12/18 (金)</td>
+              <td>神戶海洋博物館（含川崎重工世界）</td>
+              <td class="num">¥900</td>
+              <td class="num">¥1,800</td>
+              <td class="note">成人票價（17:30 停止入館）</td>
+            </tr>
+            <tr>
+              <td style="white-space:nowrap;">12/19 (土)</td>
+              <td>魚鱗之家（含展望美術館）</td>
+              <td class="num">¥1,100</td>
+              <td class="num">¥2,200</td>
+              <td class="note">成人票價</td>
+            </tr>
+            <tr>
+              <td style="white-space:nowrap;">12/19 (土)</td>
+              <td>北野天滿神社</td>
+              <td class="num">¥0</td>
+              <td class="num">¥0</td>
+              <td class="note">免費參觀</td>
+            </tr>
+            <tr>
+              <td style="white-space:nowrap;">12/19 (土)</td>
+              <td>風見雞之館 ＋ 萌黃之館（2 館共通券）</td>
+              <td class="num">¥800</td>
+              <td class="num">¥1,600</td>
+              <td class="note">單買各 ¥500，買 2 館共通券現省 ¥200/人</td>
+            </tr>
+            <tr>
+              <td style="white-space:nowrap;">12/21 (月)</td>
+              <td>神戶動物王國</td>
+              <td class="num">¥2,400</td>
+              <td class="num">¥4,800</td>
+              <td class="note">成人入園門票</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="實景照片放大檢視">
+    <div class="modal-card lightbox-card">
+      <div class="modal-head" style="margin-bottom:10px;padding-bottom:8px;">
+        <h2 class="modal-title" id="lightboxTitle" style="font-size:16px;">景點照片</h2>
+        <button type="button" class="modal-close" id="closeLightboxBtn" aria-label="關閉">×</button>
+      </div>
+      <div class="lightbox-stage" id="lightboxStage"></div>
+      <div class="lightbox-credit" id="lightboxCredit"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      let currentDay = 1;
+
+      // Day Tabs
+      const tabs = Array.from(document.querySelectorAll('.day-tab'));
+      const panels = Array.from(document.querySelectorAll('.day-panel'));
+      const prevBtn = document.getElementById('prevDayBtn');
+      const nextBtn = document.getElementById('nextDayBtn');
+      const pagerText = document.getElementById('pagerText');
+      const itineraryRoot = document.getElementById('itineraryRoot');
+
+      function switchDay(dayNum, shouldScroll) {
+        const d = Math.max(1, Math.min(5, Number(dayNum) || 1));
+        currentDay = d;
+        tabs.forEach((tab) => {
+          const isMatch = Number(tab.dataset.day) === d;
+          tab.classList.toggle('active', isMatch);
+          tab.setAttribute('aria-selected', String(isMatch));
+        });
+        panels.forEach((panel) => {
+          const isMatch = Number(panel.dataset.day) === d;
+          panel.classList.toggle('active', isMatch);
+        });
+        prevBtn.disabled = d === 1;
+        nextBtn.disabled = d === 5;
+        pagerText.textContent = 'DAY ' + d + ' / 5';
+        try {
+          history.replaceState(null, '', '#day' + d);
+        } catch (e) {}
+        if (shouldScroll && itineraryRoot) {
+          const stickyTop = document.querySelector('.tabs-sticky');
+          const offset = stickyTop ? stickyTop.offsetHeight + 8 : 10;
+          const targetY = itineraryRoot.getBoundingClientRect().top + window.scrollY - offset;
+          if (window.scrollY > targetY) {
+            window.scrollTo({ top: Math.max(0, targetY), behavior: 'smooth' });
+          }
+        }
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => switchDay(tab.dataset.day, true));
+      });
+      prevBtn.addEventListener('click', () => switchDay(currentDay - 1, true));
+      nextBtn.addEventListener('click', () => switchDay(currentDay + 1, true));
+
+      // Modal Helpers (with mobile background scroll lock)
+      const hubModal = document.getElementById('hubModal');
+      const feeModal = document.getElementById('feeModal');
+      const lightboxModal = document.getElementById('lightboxModal');
+      const allModals = [hubModal, feeModal, lightboxModal];
+
+      function syncBodyModalLock() {
+        const anyOpen = allModals.some((m) => m && m.classList.contains('open'));
+        document.body.classList.toggle('modal-open', anyOpen);
+      }
+
+      function openModal(modal) {
+        if (!modal) return;
+        modal.classList.add('open');
+        syncBodyModalLock();
+      }
+
+      function closeModal(modal) {
+        if (!modal) return;
+        modal.classList.remove('open');
+        syncBodyModalLock();
+      }
+
+      function closeAllModals() {
+        allModals.forEach((m) => m && m.classList.remove('open'));
+        syncBodyModalLock();
+      }
+
+      // Live Transit Hub Modal
+      document.getElementById('openHubBtn').addEventListener('click', () => openModal(hubModal));
+      document.getElementById('closeHubBtn').addEventListener('click', () => closeModal(hubModal));
+      hubModal.addEventListener('click', (e) => {
+        if (e.target === hubModal) closeModal(hubModal);
+      });
+
+      // Fee Summary Modal
+      document.getElementById('openFeeBtn').addEventListener('click', () => openModal(feeModal));
+      document.getElementById('closeFeeBtn').addEventListener('click', () => closeModal(feeModal));
+      feeModal.addEventListener('click', (e) => {
+        if (e.target === feeModal) closeModal(feeModal);
+      });
+
+      // Photo Lightbox Modal
+      const lightboxStage = document.getElementById('lightboxStage');
+      const lightboxTitle = document.getElementById('lightboxTitle');
+      const lightboxCredit = document.getElementById('lightboxCredit');
+      document.querySelectorAll('.spot-art-box').forEach((box) => {
+        box.addEventListener('click', () => {
+          const img = box.querySelector('img');
+          if (!img) return;
+          lightboxTitle.textContent = box.dataset.lightboxTitle || '景點照片';
+          lightboxCredit.textContent = box.dataset.lightboxCredit || '';
+          lightboxStage.innerHTML = '';
+          const clone = document.createElement('img');
+          clone.src = img.src;
+          clone.alt = img.alt;
+          lightboxStage.appendChild(clone);
+          openModal(lightboxModal);
+        });
+      });
+      document.getElementById('closeLightboxBtn').addEventListener('click', () => closeModal(lightboxModal));
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) closeModal(lightboxModal);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeAllModals();
+      });
+
+      // Gentle Horizontal Touch-Swipe to Switch Days on Mobile
+      let touchStartX = 0;
+      let touchStartY = 0;
+      let touchTracking = false;
+      if (itineraryRoot) {
+        itineraryRoot.addEventListener('touchstart', (e) => {
+          if (e.touches.length !== 1 || document.body.classList.contains('modal-open')) return;
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+          touchTracking = true;
+        }, { passive: true });
+
+        itineraryRoot.addEventListener('touchend', (e) => {
+          if (!touchTracking || e.changedTouches.length !== 1) return;
+          touchTracking = false;
+          const dx = e.changedTouches[0].clientX - touchStartX;
+          const dy = e.changedTouches[0].clientY - touchStartY;
+          if (Math.abs(dx) >= 75 && Math.abs(dx) > Math.abs(dy) * 2.2) {
+            if (dx < 0 && currentDay < 5) switchDay(currentDay + 1, true);
+            else if (dx > 0 && currentDay > 1) switchDay(currentDay - 1, true);
+          }
+        }, { passive: true });
+      }
+
+      const hashMatch = location.hash && location.hash.match(/^#day([1-5])$/);
+      switchDay(hashMatch ? Number(hashMatch[1]) : 1, false);
+    })();
+  </script>
+</body>
+</html>
